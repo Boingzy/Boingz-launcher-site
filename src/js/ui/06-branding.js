@@ -24,12 +24,6 @@ const BOINGZ_FAVICON='data:image/svg+xml,'+encodeURIComponent(
  +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
  +'<circle cx="25.5" cy="30" r="4.2" fill="#09090e"/><circle cx="38.5" cy="30" r="4.2" fill="#09090e"/></svg>');
 
-const ICH_FAVICON='data:image/svg+xml,'+encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
- +'<circle cx="32" cy="32" r="32" fill="#09090e"/>'
- +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
- +'<circle cx="25.5" cy="30" r="4.2" fill="#09090e"/><circle cx="38.5" cy="30" r="4.2" fill="#09090e"/></svg>');
-
 /* ---- icon set: one place, so every control uses the same line weight ---- */
 const PATHS={
   home:'M4 11.2 12 4l8 7.2M6 9.8V20h12V9.8',
