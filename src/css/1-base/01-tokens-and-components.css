@@ -94,7 +94,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
 /* ---------- ICH feature card ---------- */
 .feat{
   position:relative;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr) auto;
-  align-items:center;gap:22px;padding:22px 24px;border-radius:var(--r4);
+  align-items:center;gap:18px;padding:18px 20px;border-radius:var(--r4);
   background:linear-gradient(110deg,color-mix(in srgb,var(--ac) 9%,var(--s1)),var(--s1) 55%),var(--s1);
   border:1px solid var(--line2);box-shadow:var(--sh2);
 }
@@ -103,7 +103,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
   background:radial-gradient(520px circle at 8% -40%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 62%);
 }
 .feat>*{position:relative;z-index:1}
-.feat .fi{flex:none;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line2),0 0 0 5px rgba(255,255,255,.02),var(--sh2)}
+.feat .fi{flex:none;width:66px;height:66px;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line2),0 0 0 5px rgba(255,255,255,.02),var(--sh2)}
 .feat .fi svg,.feat .fi img{width:100%;height:100%;display:block}
 .feat .fb{min-width:0}
 .feat .tagline{display:inline-flex;align-items:center;gap:6px;margin-bottom:8px;padding:3px 9px;border-radius:20px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac-tx);background:var(--ac-soft);border:1px solid var(--ac-line)}
@@ -113,7 +113,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips span{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:550;padding:4px 9px;border-radius:7px;background:var(--s3);color:var(--tx2);border:1px solid var(--line)}
 .chips span svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;color:var(--tx3)}
-.feat .fa{flex:none;display:flex;flex-direction:column;gap:8px;min-width:208px}
+.feat .fa{flex:none;display:flex;flex-direction:column;gap:8px;min-width:180px}
 
 /* ---------- buttons ---------- */
 .btn{
@@ -246,4 +246,3 @@ html[data-fxlevel="off"] .segc .segi{transition:none}
 .selwrap svg{position:absolute;right:9px;width:13px;height:13px;pointer-events:none;color:var(--tx3);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 select.field{appearance:none;-webkit-appearance:none;padding-right:28px}
 .cspace{flex:1}
-
