@@ -31,12 +31,10 @@ async function launchMainFrame(){
   f.onload=reveal;t=setTimeout(reveal,12000);f.srcdoc=text;document.body.appendChild(f);
   const bar=document.createElement('div');bar.className='appbar';bar.id='appBar';
   bar.innerHTML='<button type="button" data-a="app">'+svgi('dl')+'<span>App</span></button>'
-   +'<button type="button" data-a="l">'+svgi('dl')+'<span>Launcher</span></button>'
    +'<button type="button" class="x" data-a="x">'+svgi('x')+'<span>Close</span></button>';
   bar.onclick=e=>{
     const a=e.target.closest('button');if(!a)return;
     if(a.dataset.a==='app')downloadText(slug(MAIN_APP.name)+'.html',text);
-    else if(a.dataset.a==='l')dlLauncher();
     else{f.remove();bar.remove();ROOT.classList.remove('app-open');launching=false;setStatus(null);identitySync();coverSync()}
   };
   document.body.appendChild(bar);
@@ -92,4 +90,3 @@ function handOffInvite(f,host){
   };
   try{host.addEventListener('message',on)}catch(_){}
 }
-
