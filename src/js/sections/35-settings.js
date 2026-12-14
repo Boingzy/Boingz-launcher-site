@@ -197,13 +197,10 @@ PANES.behavior=()=>grp('How apps open','Where a game, app or hub goes when you t
   tgl('tbc','Move to about:blank on first click','On: the first click anywhere in the launcher, even on an app, reopens it in an about:blank tab and closes this one. Nothing happens when the launcher is already running in about:blank.',blankClickOn())
  +  segRow('Open apps in','Auto keeps each app inside an about:blank tab, so the tab keeps your cloak or your own name and icon while it runs. Separate tab sends the tab to the app itself. In the launcher uses a frame with a toolbar, which always works even when popups are blocked.','openTabs',OPENMODES)
  +tgl('tab0','Open Auto in about:blank','On: Auto opens each app inside an about:blank page, and if this launcher is already running in about:blank it opens the app right here instead of making another blank tab. Apps only start loading once the launcher has finished starting up. Off: Auto behaves like Separate tab.',autoBlankOn())
- +row('Open the launcher in a separate tab','Opens a second tab running the newest launcher. This tab stays open.',
+ +row('Open the launcher in a separate tab','This opens a second browser tab running the launcher, pulling the newest version and falling back to a built-in copy if it can’t reach GitHub. This tab stays open — nothing here is closed or sent anywhere else.',
    '<button class="btn sec sm" id="setTab" type="button">'+svgi('tab')+'Open</button>')
  +tgl('ttr','Didn’t-load helper','After opening something in a new tab, offer to open it inside the launcher instead when you come back.',store.get('trouble',true)))
- +grp('Launch delay','Preserved from 1.x, including the 0–60 second range and the recommended 6 seconds.',delayPanel())
- +grp('Downloads','',
-   row('Download launcher','A small auto-updating loader. It always pulls the newest launcher, and falls back to a built-in copy offline.',
-     '<button class="btn pri sm" id="setDl" type="button">'+svgi('dl')+'Download</button>'));
+ +grp('Launch delay','Preserved from 1.x, including the 0–60 second range and the recommended 6 seconds.',delayPanel());
 WIRE.behavior=()=>{
   const abRow=()=>{const r=$('#tab0');if(r){const sr=r.closest('.setrow');if(sr)sr.classList.toggle('dim',openMode()!=='auto')}};
   seg($('#openTabs'),k=>{store.set('open',k);abRow();if(at==='home')fillHomeDynamic();toast(k==='auto'?'Apps open automatically'+(autoBlankOn()?' in about:blank':''):k==='tab'?'Apps open in a separate tab':'Apps open inside the launcher')},openMode());
@@ -212,7 +209,6 @@ WIRE.behavior=()=>{
   abRow();
   $('#setTab').onclick=()=>openTabDialog();
   bindToggle('ttr','trouble');
-  $('#setDl').onclick=dlLauncher;
   wireDelay();
 };
 
@@ -440,7 +436,7 @@ WIRE.advanced=()=>{
 };
 
 /* ---- 10. About ---- */
-PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
+PANES.about=()=>grp('Boingz Hub Launcher',' ',
   '<div class="kvs">'
    +'<div class="kv"><small>Version</small><b>'+LVER+'</b></div>'
    +'<div class="kv"><small>Design</small><b>Modern 3.1</b></div>'
@@ -448,8 +444,7 @@ PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
    +'<div class="kv"><small>Made by</small><b>Jace</b></div>'
   +'</div>'
  +row('What’s new','What changed in the latest update ('+LVER+').','<button class="btn sec sm" id="abNew" type="button">'+svgi('spark')+'Open</button>')
- +row('Replay the tutorial','The guided tour from your first visit.','<button class="btn sec sm" id="abTour" type="button">'+svgi('play')+'Replay</button>')
- +row('Download launcher','The auto-updating loader.','<button class="btn sec sm" id="abDl" type="button">'+svgi('dl')+'Download</button>'))
+ +row('Replay the tutorial','The guided tour from your first visit.','<button class="btn sec sm" id="abTour" type="button">'+svgi('play')+'Replay</button>'))
  +grp('What changed in 3.2','',
    '<ul class="chg">'
    +'<li>Surge, an AI chatbot made by Suki, is built in and featured on Home. It runs from GitHub with jsDelivr and built-in backups.</li>'
@@ -481,6 +476,4 @@ PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
 WIRE.about=()=>{
   $('#abTour').onclick=()=>obStart(true);
   $('#abNew').onclick=()=>wnOpen();
-  $('#abDl').onclick=dlLauncher;
 };
-

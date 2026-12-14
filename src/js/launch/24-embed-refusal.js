@@ -254,7 +254,6 @@ function vMoreSync(){
   host.innerHTML='';vMore=null;
   const items=[];
   if(vCur&&!vCur.repo)items.push({value:'dl',label:'Download this app as one page'});
-  items.push({value:'dll',label:'Download the launcher'});
   items.push({sep:true});
   items.push({value:'tab',label:'Open in a new tab'});
   items.push({value:'reload',label:'Reload'});
@@ -267,7 +266,6 @@ function vMoreSync(){
     items:items,
     onChange:k=>{
       if(k==='dl'&&vCur)dlApp(vCur.name,vCur.url,vText);
-      else if(k==='dll')dlLauncher();
       else if(k==='tab'&&vCur)openTab(vCur);
       else if(k==='reload'&&vCur)viewerOpen(vCur);
       else if(k==='bare'){V.classList.add('bare');vBarSync();toast('Toolbar hidden \u2014 use \u201cShow bar\u201d to bring it back')}
@@ -287,4 +285,3 @@ function vMoreSync(){
     t.title='More actions';
   }
 }
-

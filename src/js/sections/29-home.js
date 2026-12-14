@@ -15,16 +15,8 @@ function tilesHtml(){
   +'<div class="tile s2" style="--i:11"><h4>'+svgi('chart')+'Your stats</h4><div class="nums"><div><b id="st1" style="font-size:24px"></b><span class="v">things opened</span></div><div><b id="st2" style="font-size:24px"></b><span class="v">favorites</span></div></div><span class="v" id="st3"></span></div>'
   +'</div>';
 }
-const SITE_FEATURES=[
-  ['globe','Itsukis Chat','Global chat, private rooms and announcements. Up to 10 images per message and @pings.'],
-  ['chat','Itsuki DMs','Private chats with a friend request system.'],
-  ['music','Music player','Search songs and play them while you chat, with a seekable progress bar.'],
-  ['ticket','VIP Lounge & Daily Spin','A VIP room, Legend and Star roles, and a daily spin for rewards.'],
-  ['gift','Seasonal passes','Level up for titles, badges and glowing name effects everyone can see.'],
-  ['cog','Settings','Style your bubbles, set a personal background, tune blur and add pronouns.']
-];
 const FOOT='<footer class="foot">'
- +'<div class="foot-card"><span class="fc-i">'+ichMark({label:'ICH'})+'</span><div><b>Itsukis Chat Hub Launcher</b><span>Version '+LVER+' · made by <strong>Jace</strong></span></div></div>'
+ +'<div class="foot-card"><span class="fc-i">'+ichMark({label:'ICH'})+'</span><div><b>Boingz Hub Launcher</b><span>Version '+LVER+' · made by <strong>Jace</strong></span></div></div>'
  +'<div class="tqq"><span class="tqq-badge">TQQ</span><div class="tqq-txt"><small>Name inspiration</small><b>The Quintessential Quintuplets</b></div>'
  +'<div class="tqq-sis" aria-hidden="true"><i style="background:#ff9ec4"></i><i style="background:#b78cff"></i><i style="background:#5aa9ff"></i><i style="background:#5ee08a"></i><i style="background:#ff5d73"></i></div></div>'
  +'<div class="foot-keys"><kbd>1</kbd>–<kbd>5</kbd> sections · <kbd>/</kbd> search · <kbd>Esc</kbd> close</div></footer>';
@@ -33,20 +25,17 @@ const FOOT='<footer class="foot">'
    window.__ICON, is still used by the desktop mode's icons.) */
 function brandArt(label){return ichMark({label:label||'ICH'})}
 function featCard(){
-  const chips=[['chat','Global chat'],['bell','DMs'],['music','Music'],['ticket','VIP & daily spin'],['gift','Seasonal passes']];
-  return '<section class="feat"><i class="xm-cap" aria-hidden="true"></i>'
-   +'<div class="fi">'+brandArt("Itsuki's Chat Hub")+'</div>'
-   +'<div class="fb"><span class="tagline"><i></i>Main site</span><h3>Itsuki’s Chat Hub</h3>'
-     +'<p>The global chat hub: rooms, DMs, music, the VIP lounge and seasonal passes. Sign in with your account and jump straight into chat.</p>'
-     +'<div class="chips">'+chips.map(([i,t])=>'<span>'+svgi(i)+esc(t)+'</span>').join('')+'</div></div>'
+  const title='Boingz Hub';
+  const letters=Array.from(title).map((ch,i)=>
+    ch===' '?'<span class="boingz-space" aria-hidden="true">&nbsp;</span>'
+      :'<span class="boingz-letter" style="--letter-index:'+i+'" aria-hidden="true">'+esc(ch)+'</span>'
+  ).join('');
+  return '<section class="feat">'
+   +'<div class="fi">'+brandArt('Boingz Hub')+'</div>'
+   +'<div class="fb"><h3 class="boingz-title" aria-label="Boingz Hub">'+letters+'</h3>'
+     +'<p>The perfect hub for all your unblocked needs.</p></div>'
    +'<div class="fa">'
-     +'<button class="btn pri wide launch" id="mainGo" type="button">'+svgi('rocket')+'<span>Launch Chat Hub</span></button>'
-     +'<span class="fnote" id="mainNote"></span>'
-     +'<button class="dlcard" id="homeDl" type="button" aria-label="Download the auto-updating launcher">'
-       +'<span class="dli"><svg class="i-dl" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.dl+'"/></svg>'
-       +'<svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.check+'"/></svg></span>'
-       +'<span class="dlt"><b>Download Launcher</b><small>Auto-updating · always the latest</small></span>'
-       +'<span class="dlgo">'+svgi('chevr')+'</span></button>'
+     +'<button class="btn pri wide launch" id="mainGo" type="button">'+svgi('rocket')+'<span>Explore Games</span></button>'
    +'</div></section>';
 }
 /* A quiet line on the dashboard about the wait, so nobody has to find out the
@@ -66,8 +55,8 @@ function loadNote(){
    +'</section>';
 }
 /* The dashboard reads top to bottom in order of what you came for: who and
-   when (the greeting), the main site, your own things (favorites and recent),
-   Suki's games, then the at-a-glance tiles and the main-site tour. */
+   when (the greeting), the Boingz Hub intro, your own things (favorites and recent),
+   Suki's games, then the at-a-glance tiles. */
 function renderHome(){
   const sukis=ALL.filter(h=>h.group==='Apps By Suki');
   const hor=sukis.find(h=>h.arena),rest=sukis.filter(h=>!h.arena&&!h.main);
@@ -87,9 +76,6 @@ function renderHome(){
   h.push('<div class="grid">'+(hor?arena(hor):'')+rest.map((x,i)=>card(x,i)).join('')+'</div>');
   h.push('<div class="sec-h"><h3>'+modeIc('spark')+'At a glance</h3></div>');
   h.push(tilesHtml());
-  h.push('<div class="sec-h"><h3>'+modeIc('layers')+'What’s on the main site</h3></div>');
-  h.push('<section class="feats">'+SITE_FEATURES.map(([i,t,d])=>
-    '<div class="opt"><div class="ic">'+svgi(i)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>').join('')+'</section>');
   h.push(FOOT);
   h.push('</div>');
   $('#s-home').innerHTML=h.join('');
@@ -141,4 +127,3 @@ function fillHomeDynamic(){
   tick();
 }
 window._onTheme=()=>{if(at==='home')fillHomeDynamic();if(at==='set')refreshThemeUI()};
-

@@ -184,3 +184,18 @@ html[data-fxlevel="off"] .tg i{transition:none}
 .pill svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:560px){.delay .drow{flex-wrap:wrap}.delay input[type=range]{flex:1 0 100%;order:3}}
 
+
+
+/* Boingz Hub wordmark: a soft staggered bounce, with motion settings respected. */
+.boingz-title{display:inline-flex;align-items:baseline;white-space:pre}
+.boingz-letter{display:inline-block;animation:boingzLetterBounce 1.8s ease-in-out infinite;animation-delay:calc(var(--letter-index,0)*.075s)}
+.boingz-space{display:inline-block;width:.28em}
+@keyframes boingzLetterBounce{
+  0%,72%,100%{transform:translateY(0)}
+  8%{transform:translateY(-7px)}
+  16%{transform:translateY(0)}
+  24%{transform:translateY(-3px)}
+  32%{transform:translateY(0)}
+}
+html[data-fxlevel="off"] .boingz-letter{animation:none}
+@media(prefers-reduced-motion:reduce){.boingz-letter{animation:none}}

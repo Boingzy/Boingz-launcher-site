@@ -2,7 +2,7 @@
    The launcher tab says what this actually is, unless the user types their own
    name for it. (3.1's website cloaks — see WEBSITE CLOAKS — change the title
    and icon of launched app tabs only; they never imitate a page's content.) */
-const APP_TITLE='Itsukis Chat Hub Launcher';
+const APP_TITLE='Boingz Hub Launcher';
 const tabName=()=>String(store.get('tabName','')||'').trim();
 const tabTitle=()=>tabName()||APP_TITLE;
 
@@ -67,4 +67,3 @@ function applyTabIdentity(){
     document.head.appendChild(l);
   }catch(_){}
 }
-

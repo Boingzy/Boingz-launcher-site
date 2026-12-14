@@ -14,9 +14,9 @@ function osBuild(){
   if(osEl)return;
   osEl=document.createElement('div');osEl.className='os';osEl.id='os';
   osEl.innerHTML='<div class="os-wall"></div>'
-   +'<div class="os-menubar"><b>Itsukis</b><span>File</span><span>Window</span><span>Help</span><div class="mr"><span>􀊫</span><span id="osMacClock"></span></div></div>'
+   +'<div class="os-menubar"><b>Boingz Hub</b><span>File</span><span>Window</span><span>Help</span><div class="mr"><span>􀊫</span><span id="osMacClock"></span></div></div>'
    +'<div class="os-icons" id="osIcons"></div>'
-   +'<div class="os-win" id="osWin"><div class="os-bar" id="osBar"><span class="wi"><img data-ic alt=""></span><b id="osTitle">Itsukis Hub</b>'
+   +'<div class="os-win" id="osWin"><div class="os-bar" id="osBar"><span class="wi"><img data-ic alt=""></span><b id="osTitle">Boingz Hub</b>'
      +'<div class="os-ctl"><button data-w="min" type="button" title="Minimise">&#9472;</button><button data-w="max" type="button" title="Maximise">&#9723;</button><button data-w="close" type="button" title="Close">&#10005;</button></div></div>'
      +'<div class="os-body" id="osBody"></div></div>'
    +'<div class="os-start" id="osStart"><input class="osq" id="osQ" placeholder="Search apps, games and hubs…" autocomplete="off" spellcheck="false">'
@@ -31,14 +31,14 @@ function osBuild(){
 
   /* desktop icons */
   const icons=[{k:'main',n:"Itsuki's Chat Hub",h:MAIN_ITEM}].concat(OS_SHORT.map(([k,e,n])=>({k,n,e})))
-    .concat([{k:'dl',n:'Download Launcher',e:'⬇️'},{k:'bin',n:'Recycle Bin',e:'🗑️'}]);
+    .concat([{k:'bin',n:'Recycle Bin',e:'🗑️'}]);
   $('#osIcons',osEl).innerHTML=icons.map(i=>'<button class="os-icn" type="button" data-os="'+i.k+'">'
     +(i.h?osGl(i.h):'<span class="gl">'+i.e+'</span>')+'<span>'+esc(i.n)+'</span></button>').join('');
 
   /* taskbar */
   $('#osMid',osEl).innerHTML='<button class="os-tbtn os-sb" id="osStartBtn" type="button" title="Start">'
     +'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg></button>'
-    +'<button class="os-tbtn" data-os="win" id="osWinBtn" type="button" title="Itsukis Hub"><span class="gl"><img data-ic alt=""></span></button>'
+    +'<button class="os-tbtn" data-os="win" id="osWinBtn" type="button" title="Boingz Hub"><span class="gl"><img data-ic alt=""></span></button>'
     +OS_SHORT.map(([k,e,n])=>'<button class="os-tbtn" data-os="'+k+'" type="button" title="'+n+'">'+e+'</button>').join('')
     +'<button class="os-tbtn" data-os="main" type="button" title="Launch the Chat Hub">💬</button>';
   $$('img[data-ic]',osEl).forEach(i=>i.src=ICON);
@@ -60,7 +60,6 @@ function osBuild(){
     if(k){
       const a=k.dataset.os;osStart(false);
       if(a==='main'){osWin.classList.add('hide');osSync();mainFlow()}
-      else if(a==='dl'){dlLauncher()}
       else if(a==='bin'){toast('Nothing in here 🗑️')}
       else if(a==='win'){osShow()}
       else{osShow();go(a)}
@@ -142,4 +141,3 @@ function applyOS(){
   try{ind.done=false;ind();segs.forEach(s=>s.place())}catch(_){}
   dotSync(true);                     /* the desktop has its own wallpaper */
 }
-

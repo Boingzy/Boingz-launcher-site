@@ -17,7 +17,8 @@ function renderLib(){
      +'<span class="ccount" id="libCount"></span>'
    +'</div>'
    +'<div class="sbar lsbar"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.search+'"/></svg><input class="search" id="lq" placeholder="Filter this list…" autocomplete="off" spellcheck="false" aria-label="Filter the library" value="'+esc(libQ)+'"></div>'
-   +'<div class="grid" id="libGrid"></div></div>';
+   +'<div class="grid" id="libGrid"></div>'
+   +'<div class="credit">These games belong to their original creators. Full credit to them.</div></div>';
   libSeg=seg($('#libTabs'),k=>{libSec=k;store.set('libSec',k);drawLib()},libSec);
   seg($('#libLay'),k=>lookSet('layout',k),lookGet('layout'));
   const lq=$('#lq');
@@ -87,4 +88,3 @@ function renderFavs(quiet){
      :'<div class="empty2"><span class="em2">'+svgi('star')+'</span><b>No favorites yet</b>Tap the heart on any game, hub or proxy and it shows up here.</div>')
    +'</div>';
 }
-
