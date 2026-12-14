@@ -1,5 +1,5 @@
 /* ======== js_abdoc.js ======== */
-const AB_RAW='https://raw.githubusercontent.com/jace01b-web/ICH-launcher-site/main/index.html';
+const AB_RAW='https://raw.githubusercontent.com/Boingzy/Boingz-launcher-site/main/index.html';
 const AB_NAME='ich-blank';
 /* already running inside the about:blank copy? then never launch again (that was the infinite loop) */
 function inBlank(){
