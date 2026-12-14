@@ -3,13 +3,7 @@ $('#stage').addEventListener('click',e=>{
   if(themeClick(e))return;
   const g=e.target.closest('[data-go]');
   if(g){go(g.dataset.go);if(g.dataset.cat&&typeof showCat==='function')showCat(g.dataset.cat);return}
-  if(e.target.closest('#homeDl')){
-    dlLauncher();
-    const hb=$('#homeDl');hb.classList.add('done');
-    clearTimeout(hb._t);hb._t=setTimeout(()=>hb.classList.remove('done'),2200);
-    return;
-  }
-  if(e.target.closest('#mainGo')){mainFlow();return}
+  if(e.target.closest('#mainGo')){go('lib');return}
   if(e.target.closest('#holTile')){go('set');setTimeout(()=>showCat('themes'),0);return}
   const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();toggleFav(f.dataset.fav);return}
   const x=e.target.closest('[data-ext]');if(x){e.stopPropagation();launchExternal(byKey[x.dataset.ext]);return}
@@ -94,4 +88,3 @@ $('#pbBg').onclick=e=>{if(e.target.id==='pbBg')closePopupBlocked()};
 $('#modeX').onclick=()=>{if(!launching)closeModeModal()};
 $('#modeRetry').onclick=()=>{launching=false;launchMainFrame()};
 $('#modeBg').onclick=e=>{if(e.target.id==='modeBg'&&!launching)closeModeModal()};
-
