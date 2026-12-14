@@ -1,28 +1,35 @@
-/* ===================== BRANDING =====================
-   An original ICH mark: black disc, white conversation bubble, two dots.
-   Drawn as SVG so it is crisp at 16, 32, 48, 64 and 128px, and so it never
-   depends on the network. `solid` drops the dots for the smallest sizes. */
 
 /* ===================== BRANDING =====================
-   Boingz Hub original branding.
+   Boingz Hub branding.
+   Keep the original ichMark() and ICH_FAVICON names so existing
+   references throughout the site continue working.
 */
-function boingzMark(opts){
+
+/* Main Boingz Hub mark */
+function ichMark(opts){
   opts=opts||{};
-  const solid=!!opts.solid,id='g'+Math.random().toString(36).slice(2,8);
-  return '<svg viewBox="0 0 64 64" role="img" aria-label="'+esc(opts.label||'Boingz Hub')+'" xmlns="http://www.w3.org/2000/svg">'
-   +'<defs><radialGradient id="'+id+'" cx="34%" cy="26%" r="78%">'
-     +'<stop offset="0" stop-color="#34345a"/><stop offset=".55" stop-color="#17172b"/><stop offset="1" stop-color="#080812"/>'
-   +'</radialGradient></defs>'
-   +'<circle cx="32" cy="32" r="32" fill="url(#'+id+')"/>'
-   +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
-   +(solid?'':'<circle cx="25.5" cy="30" r="3.9" fill="#17172b"/><circle cx="38.5" cy="30" r="3.9" fill="#17172b"/>')
-   +'</svg>';
+  const solid=!!opts.solid;
+
+  const mark = solid
+    ? '<path fill="#fff" d="M14 12h10l18 23V12h9v40H41L23 29v23h-9Z"/>'
+    : '<path fill="#fff" d="M14 12h10l18 23V12h9v40H41L23 29v23h-9Z"/>';
+
+  return '<svg viewBox="0 0 64 64" role="img" aria-label="'
+    +esc(opts.label||'Boingz Hub')
+    +'" xmlns="http://www.w3.org/2000/svg">'
+    +mark
+    +'</svg>';
 }
-const BOINGZ_FAVICON='data:image/svg+xml,'+encodeURIComponent(
+
+/* Boingz Hub favicon */
+const ICH_FAVICON='data:image/svg+xml,'+encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
- +'<circle cx="32" cy="32" r="32" fill="#09090e"/>'
- +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
- +'<circle cx="25.5" cy="30" r="4.2" fill="#09090e"/><circle cx="38.5" cy="30" r="4.2" fill="#09090e"/></svg>');
+  +'<rect x="3" y="3" width="58" height="58" rx="15" fill="#09090e"/>'
+  +'<path d="M15 16h9l17 22V16h8v32h-9L23 26v22h-8Z"'
+  +' fill="none" stroke="#fff" stroke-width="3.2"'
+  +' stroke-linecap="square" stroke-linejoin="miter"/>'
+  +'</svg>'
+);
 
 /* ---- icon set: one place, so every control uses the same line weight ---- */
 const PATHS={
@@ -79,6 +86,7 @@ const PATHS={
   bell:'M12 4a5.5 5.5 0 0 1 5.5 5.5c0 4 1.5 5.5 1.5 5.5H5s1.5-1.5 1.5-5.5A5.5 5.5 0 0 1 12 4Zm-2 14.5a2 2 0 0 0 4 0',
   tab:'M4.5 6.5h5l1.5 2h8.5v9a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5Zm11 4v6m-3-3h6'
 };
+
 /* The size and stroke go on as presentation attributes, which any CSS rule still
    overrides. Without them an inline <svg> with only a viewBox renders 0x0 (or as a
    black blob) wherever no rule happens to size it. */
@@ -88,6 +96,6 @@ function svgi(n,cls){
    +' stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
    +(cls?' class="'+cls+'"':'')+' aria-hidden="true"><path d="'+d+'"/></svg>';
 }
+
 /* section-heading icons (Classic used emoji here; 3.0 always uses the icon set) */
 const modeIc=name=>svgi(name);
-
