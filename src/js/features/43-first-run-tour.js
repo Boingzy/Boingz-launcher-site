@@ -31,7 +31,7 @@ const OB_STEPS=[
   {ic:'menu',t:'Find your way around',sel:['#nav .tabs','#mtabs'],
    d:'This is the navigation. <b>Home</b> is your dashboard, <b>Games</b> holds every game, app and hub, <b>Proxies</b> opens blocked sites, <b>Favorites</b> keeps what you’ve pinned, and <b>Settings</b> is where you make it yours. Keys <kbd>1</kbd>–<kbd>5</kbd> jump between them.'},
   {ic:'home',t:'Your Home dashboard',go:'home',sel:['#s-home .feat'],
-   d:'Home greets you and puts the main site front and centre: <b>Launch Chat Hub</b> opens Itsuki’s Chat Hub. Below it are your favorites, the things you opened recently, Suki’s games and a few at-a-glance tiles.'},
+   d:'Home introduces Boingz Hub. Use <b>Explore Games</b> to browse the library, then find your favorites, recently opened items and dashboard below.'},
   {ic:'games',t:'Games and hubs',sel:['#nav [data-s="lib"]','#mtabs [data-s="lib"]'],
    d:'The full library. Filter by Apps, Hubs or Links, sort A–Z or favorites first, and switch between Cards, List and Tiles. Tap a card to open it, or its <b>New tab</b> button to open it in a separate tab.'},
   {ic:'search',t:'Search everything',sel:['#sbarTop'],
@@ -133,7 +133,7 @@ function obShow(i,dir){
   if(st.kind==='welcome'){
     hero.innerHTML='<span class="ob-logo">'+ichMark({label:'ICH'})+'</span>';
     ic.innerHTML='';
-    $('#obT',el).textContent='Welcome to Itsukis Chat Hub!';
+    $('#obT',el).textContent='Welcome to Boingz Hub!';
     $('#obD',el).innerHTML='<span class="ob-sub">Your games, hubs, proxies, and favorite tools — all in one place.</span>'
       +'Everything here is unlocked and opens straight from the launcher, no sign-in needed. Take a 30-second tour to see where things are.';
   }else if(st.kind==='finish'){
@@ -254,4 +254,3 @@ function obAuto(){
     obStart(false);
   },420);
 }
-
