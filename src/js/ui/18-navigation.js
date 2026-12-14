@@ -10,20 +10,18 @@ function renderNav(){
       +'<b>'+n+'</b>'+(k==='favs'?'<em id="fb"></em>':'')+'</button>').join('')
    +'</div>';
   nav.innerHTML='<div class="brand"><span class="bi">'+ichMark({label:'ICH'})+'</span>'
-    +'<span class="bt"><b>Itsukis Chat Hub</b><small>Launcher '+LVER+'</small></span></div>'
+    +'<span class="bt"><b>Boingz Hub</b><small>Launcher '+LVER+'</small></span></div>'
     +'<div class="nlabel">Library</div>'+tabsHtml
     +'<div class="nspace"></div>'
     +'<div class="nfoot">'
       +'<button class="nbtn" id="navTab" type="button">'+svgi('tab')+'<span>Open in separate tab</span></button>'
       +'<button class="nbtn" id="navCloak" type="button" hidden><img class="nck" id="navCkIc" alt="" width="17" height="17"><span id="navCkTx">Show cloak</span><s><kbd id="navCloakKey"></kbd></s></button>'
       +'<button class="nbtn" id="navPause" type="button">'+svgi('pause')+'<span>Quick Pause</span><s><kbd id="navPauseKey"></kbd></s></button>'
-      +'<button class="nbtn" id="navDl" type="button">'+svgi('dl')+'<span>Download launcher</span></button>'
     +'</div>';
   $('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){go(b.dataset.s);closeDrawer()}};
   $('#navTab').onclick=()=>{closeDrawer();openTabDialog()};
   $('#navPause').onclick=()=>{closeDrawer();qpOn('button')};
   $('#navCloak').onclick=()=>{closeDrawer();cloakOpen('button')};
-  $('#navDl').onclick=dlLauncher;
   navKeySync();
   /* the phone and tablet tab bar: the same five sections, always in reach */
   const mt=$('#mtabs');
@@ -218,4 +216,3 @@ document.addEventListener('animationend',e=>{
   if(e.animationName==='mvout'&&goLeave&&e.target===goLeave)goClear();
 });
 const gotoSection=go;
-
