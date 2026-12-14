@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#07070b">
-<meta name="description" content="Itsukis Chat Hub Launcher - games, apps, hubs and proxies in one place.">
-<title>Itsukis Chat Hub Launcher</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Ccircle%20cx='32'%20cy='32'%20r='32'%20fill='%2309090e'/%3E%3Cpath%20fill='%23fff'%20d='M21%2015h22a9%209%200%200%201%209%209v12a9%209%200%200%201-9%209H31.6l-8.2%206.4A1.6%201.6%200%200%201%2020.8%2050v-5.4A9%209%200%200%201%2012%2035.6V24a9%209%200%200%201%209-9Z'/%3E%3Ccircle%20cx='25.5'%20cy='30'%20r='4.2'%20fill='%2309090e'/%3E%3Ccircle%20cx='38.5'%20cy='30'%20r='4.2'%20fill='%2309090e'/%3E%3C/svg%3E">
+<meta name="description" content="Boingz Hub Launcher - games, apps, hubs and proxies in one place.">
+<title>Boingz Hub Launcher</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2258%22%20height%3D%2258%22%20rx%3D%2215%22%20fill%3D%22%2309090e%22%2F%3E%3Cpath%20d%3D%22M15%2016h9l17%2022V16h8v32h-9L23%2026v22h-8Z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22square%22%20stroke-linejoin%3D%22miter%22%2F%3E%3C%2Fsvg%3E">
 <style id="css-base" media="all">
 /* ======================================================================
    LAUNCHER 2.0 — BASE
@@ -105,7 +105,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
 /* ---------- ICH feature card ---------- */
 .feat{
   position:relative;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr) auto;
-  align-items:center;gap:22px;padding:22px 24px;border-radius:var(--r4);
+  align-items:center;gap:18px;padding:18px 20px;border-radius:var(--r4);
   background:linear-gradient(110deg,color-mix(in srgb,var(--ac) 9%,var(--s1)),var(--s1) 55%),var(--s1);
   border:1px solid var(--line2);box-shadow:var(--sh2);
 }
@@ -114,7 +114,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
   background:radial-gradient(520px circle at 8% -40%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 62%);
 }
 .feat>*{position:relative;z-index:1}
-.feat .fi{flex:none;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line2),0 0 0 5px rgba(255,255,255,.02),var(--sh2)}
+.feat .fi{flex:none;width:66px;height:66px;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line2),0 0 0 5px rgba(255,255,255,.02),var(--sh2)}
 .feat .fi svg,.feat .fi img{width:100%;height:100%;display:block}
 .feat .fb{min-width:0}
 .feat .tagline{display:inline-flex;align-items:center;gap:6px;margin-bottom:8px;padding:3px 9px;border-radius:20px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac-tx);background:var(--ac-soft);border:1px solid var(--ac-line)}
@@ -124,7 +124,7 @@ html[data-fxlevel="off"] .sres{animation:none!important}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips span{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:550;padding:4px 9px;border-radius:7px;background:var(--s3);color:var(--tx2);border:1px solid var(--line)}
 .chips span svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;color:var(--tx3)}
-.feat .fa{flex:none;display:flex;flex-direction:column;gap:8px;min-width:208px}
+.feat .fa{flex:none;display:flex;flex-direction:column;gap:8px;min-width:180px}
 
 /* ---------- buttons ---------- */
 .btn{
@@ -257,7 +257,6 @@ html[data-fxlevel="off"] .segc .segi{transition:none}
 .selwrap svg{position:absolute;right:9px;width:13px;height:13px;pointer-events:none;color:var(--tx3);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 select.field{appearance:none;-webkit-appearance:none;padding-right:28px}
 .cspace{flex:1}
-
 /* ======================================================================
    CUSTOM DROPDOWN (.dd)
    A replacement for <select>, because a native one cannot be styled: the
@@ -341,7 +340,6 @@ html[data-fxlevel="off"] .dd-pop.out{transition:none}
 .pxside em{flex:none;width:7px;height:7px;border-radius:50%}
 .pxside i{margin-left:auto;font-style:normal;font-size:11px;color:var(--tx3)}
 @media(max-width:860px){.pxwrap{grid-template-columns:1fr}.pxside{position:static;flex-direction:row;flex-wrap:wrap}.pxside h5{width:100%}}
-
 /* ---------- dashboard tiles ---------- */
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .tile{padding:15px;border-radius:var(--r3);background:var(--s1);border:1px solid var(--line);min-width:0;transition:border-color var(--t1)}
@@ -528,6 +526,21 @@ html[data-fxlevel="off"] .tg i{transition:none}
 .pill svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:560px){.delay .drow{flex-wrap:wrap}.delay input[type=range]{flex:1 0 100%;order:3}}
 
+
+
+/* Boingz Hub wordmark: a soft staggered bounce, with motion settings respected. */
+.boingz-title{display:inline-flex;align-items:baseline;white-space:pre}
+.boingz-letter{display:inline-block;animation:boingzLetterBounce 1.8s ease-in-out infinite;animation-delay:calc(var(--letter-index,0)*.075s)}
+.boingz-space{display:inline-block;width:.28em}
+@keyframes boingzLetterBounce{
+  0%,72%,100%{transform:translateY(0)}
+  8%{transform:translateY(-7px)}
+  16%{transform:translateY(0)}
+  24%{transform:translateY(-3px)}
+  32%{transform:translateY(0)}
+}
+html[data-fxlevel="off"] .boingz-letter{animation:none}
+@media(prefers-reduced-motion:reduce){.boingz-letter{animation:none}}
 /* ---------- Quick Pause ---------- */
 #qpause{
   position:fixed;inset:0;z-index:2147483000;display:none;
@@ -570,7 +583,6 @@ html[data-fxlevel="subtle"] .modal-bg.show .modal{animation:vin .16s var(--ease)
 .mode-status button{margin-left:auto;height:28px;padding:0 11px;border-radius:7px;background:var(--ac);color:#fff;font-size:12px;font-weight:650}
 .spinr{flex:none;width:15px;height:15px;border-radius:50%;border:2px solid var(--s4);border-top-color:var(--ac);animation:spin .7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-
 /* ---------- viewer ----------
    --vbar is the toolbar's real height, written by the script after layout.
    The loading screen and the blocked panel are positioned from it, so they
@@ -666,7 +678,6 @@ html.app-open,html.app-open body{overflow:hidden}
 .appbar .x{background:var(--ac);color:#fff}
 .appbar svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:560px){.appbar button span{display:none}.appbar button{padding:0 8px}}
-
 /* ---------- toasts / trouble / to-top ---------- */
 .toasts{position:fixed;bottom:16px;right:16px;z-index:500;display:flex;flex-direction:column-reverse;gap:7px;pointer-events:none;max-width:min(340px,calc(100vw - 32px))}
 .toast{display:flex;align-items:center;gap:9px;padding:10px 14px;border-radius:var(--r2);background:var(--s3);border:1px solid var(--line2);box-shadow:var(--sh2);font-size:13px;font-weight:550;animation:tin .22s var(--ease),tout .25s ease 2.9s forwards}
@@ -734,7 +745,6 @@ html.booting,html.booting body{overflow:hidden}
 }
 html[data-fxlevel="off"] *,html[data-fxlevel="off"] *::before,html[data-fxlevel="off"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 html.page-hidden *,html.page-hidden *::before,html.page-hidden *::after{animation-play-state:paused!important}
-
 /* ---------- appearance: font, density and grid layout (both design modes) ----------
    Same attribute names and values the 1.x look settings used, so a stored
    preference keeps working. The Classic sheet loads after this one and layers
@@ -881,7 +891,6 @@ html[data-design="modern"][data-font="default"]{
 
 html{background:var(--bg)}
 body{background:transparent;letter-spacing:-.006em}
-
 /* ======================================================================
    2 · BACKGROUND — the signature dot field, across the whole document
 
@@ -1105,7 +1114,6 @@ html[data-fxlevel="off"] #wavefx .wf{display:none}
 .pop{display:none}
 .hero,.holi-pill,.pass,.a-card .a-vis,.foot-keys{display:none}
 .tbtn{display:none}
-
 /* ======================================================================
    3 · TYPOGRAPHY
    ====================================================================== */
@@ -1145,7 +1153,6 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
 .sec-h a svg{width:13px;height:13px;transition:transform var(--t2) var(--ease)}
 .sec-h a:hover{color:var(--tx)}
 .sec-h a:hover svg{transform:translateX(2px)}
-
 /* ======================================================================
    4 · SHELL, SIDEBAR, DRAWER
    ====================================================================== */
@@ -1260,7 +1267,6 @@ html[data-fxlevel="off"] .ind{transition:none}
 .nbtn:hover svg{color:var(--tx2)}
 .nbtn s{margin-left:auto;text-decoration:none;flex:none}
 .nbtn kbd{background:var(--s3);border-color:var(--line2);color:var(--tx3)}
-
 /* ======================================================================
    5 · TOP BAR AND SEARCH
    ====================================================================== */
@@ -1354,7 +1360,6 @@ html[data-blur="low"] .topbar{backdrop-filter:blur(6px);-webkit-backdrop-filter:
 .abtn:active{background:var(--s4)}
 .abtn.icon{padding:0;width:38px;justify-content:center}
 @media(max-width:1180px){.abtn .lb{display:none}.abtn{padding:0;width:38px;justify-content:center}}
-
 /* ======================================================================
    6 · BUTTONS AND SMALL CONTROLS
    Dark graphite surfaces, thin gray borders, a 1px inner lip, and a hover
@@ -1504,7 +1509,6 @@ html[data-fxlevel="subtle"] .pressed::after{animation-duration:.32s}
 html[data-fxlevel="off"] .pressed::after{animation:none;opacity:0}
 /* a card already has a pointer light; a press just flares it from the tap point */
 .card.pressed::after,.feat.pressed::after,.a-card.pressed::after{animation:pressGlow .5s var(--ease)}
-
 /* ======================================================================
    7 · CARDS, GRIDS, GROUP HEADINGS
    ====================================================================== */
@@ -1595,12 +1599,11 @@ html[data-fxlevel="full"] .card:hover .hub-ic{transform:scale(1.05)}
 }
 .empty2 .em2 svg{width:22px;height:22px}
 .empty2 b{font-size:15px;font-weight:600;letter-spacing:-.022em;color:#ededed;margin-bottom:6px}
-
 /* ======================================================================
    8 · THE FEATURED PANELS
    ====================================================================== */
 .feat{
-  gap:26px;padding:26px 28px;border-radius:var(--r5);
+  gap:20px;padding:20px 22px;border-radius:var(--r5);
   background:linear-gradient(170deg,#191919,#131313 58%);
   border:1px solid var(--line2);box-shadow:var(--lip2),var(--sh2);
 }
@@ -1623,7 +1626,7 @@ html[data-fxlevel="full"] .card:hover .hub-ic{transform:scale(1.05)}
 html[data-fxlevel="off"] .feat::after{display:none}
 
 .feat .fi{
-  width:72px;height:72px;border-radius:20px;
+  width:64px;height:64px;border-radius:18px;
   box-shadow:0 0 0 1px var(--line2),0 0 0 5px rgba(255,255,255,.018),var(--sh2);
 }
 .feat .tagline{
@@ -1640,7 +1643,7 @@ html[data-fxlevel="off"] .feat::after{display:none}
   background:var(--s2);color:var(--tx2);border:1px solid var(--line);
 }
 .chips span svg{width:12px;height:12px;color:var(--tx4)}
-.feat .fa{min-width:216px;gap:9px}
+.feat .fa{min-width:184px;gap:9px}
 
 /* the one light control on the page: the main launch action */
 .feat .btn.pri{
@@ -1743,7 +1746,6 @@ html[data-fxlevel="full"] .a-card:hover{transform:translateY(-2px)}
 .a-play svg{stroke-width:2.1;transition:transform var(--t2) var(--ease)}
 .a-card:hover .a-play svg{transform:translateX(3px)}
 @media(max-width:820px){.a-card{flex-direction:column;align-items:flex-start;padding:22px 20px}.a-play{width:100%;justify-content:center}}
-
 /* ======================================================================
    9 · DASHBOARD TILES
    ====================================================================== */
@@ -1802,7 +1804,6 @@ html[data-fxlevel="full"] .opt:hover{transform:translateY(-2px)}
 .opt .ic svg{width:17px;height:17px}
 .opt h3{font-size:13.5px;font-weight:550;letter-spacing:-.018em;margin-bottom:5px;color:#ededed}
 .opt p{font-size:12.5px;line-height:1.55;color:var(--tx3)}
-
 /* ======================================================================
    10 · PROXIES
    ====================================================================== */
@@ -1826,7 +1827,6 @@ html[data-fxlevel="full"] .opt:hover{transform:translateY(-2px)}
   .pxside{position:static;flex-direction:row;flex-wrap:wrap}
   .pxside h5{width:100%}
 }
-
 /* ======================================================================
    11 · SETTINGS
    ====================================================================== */
@@ -1993,7 +1993,6 @@ html[data-fxlevel="full"] .tt:hover{transform:translateY(-2px)}
 }
 .delay input[type=number]:focus{border-color:var(--line4);box-shadow:var(--lip2),0 0 0 3px rgba(255,255,255,.05)}
 .delay .dfoot{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
-
 /* ======================================================================
    12 · MODALS, TOASTS, TROUBLE, TO-TOP
    ====================================================================== */
@@ -2060,7 +2059,6 @@ html[data-blur="high"] .modal-bg.show{backdrop-filter:blur(6px);-webkit-backdrop
   box-shadow:var(--sh2),var(--lip);
 }
 .totop:hover{background:var(--s4);border-color:var(--line3);color:var(--tx)}
-
 /* ======================================================================
    13 · VIEWER, APP FRAME, QUICK PAUSE, BOOT
    ====================================================================== */
@@ -2171,7 +2169,6 @@ html.app-open .bgfx,html.app-open #dots,html.app-open #dotglow,html.app-open #wa
 #boot .bbar{width:176px;height:2px;margin:20px auto 13px;background:var(--s4)}
 #boot .bbar i{background:var(--ac)}
 #boot p{font-size:11.5px;font-weight:500;color:var(--tx4)}
-
 /* ======================================================================
    14 · FOOTER
    ====================================================================== */
@@ -2194,7 +2191,6 @@ html.app-open .bgfx,html.app-open #dots,html.app-open #dotglow,html.app-open #wa
 .tqq-txt small{font-size:9px;font-weight:600;letter-spacing:.14em;color:var(--tx4)}
 .tqq-txt b{font-size:11.5px;font-weight:550;color:var(--tx3)}
 .tqq-sis i{width:13px;height:13px;border:2px solid var(--s1);filter:grayscale(.75)}
-
 /* ======================================================================
    14b · THE CORNER CLOCK
    Sits at the bottom-left of the content area rather than the viewport, so
@@ -2371,7 +2367,6 @@ html.page-hidden .bgfx::after{animation-play-state:paused}
   .bgfx::after{animation:none}
   #dotglow,#wavefx{display:none}
 }
-
 /* ======================================================================
    16 · RESPONSIVE + SAFE AREAS
    Checked at 320 / 360 / 375 / 390 / 412 / 430 and up. Nothing may scroll
@@ -2492,7 +2487,6 @@ html.page-hidden .bgfx::after{animation-play-state:paused}
 ::-webkit-scrollbar-thumb{background:#2a2a2a;border:3px solid transparent;background-clip:padding-box;border-radius:8px}
 ::-webkit-scrollbar-thumb:hover{background:#3a3a3a;background-clip:padding-box}
 @supports not selector(::-webkit-scrollbar){*{scrollbar-width:thin;scrollbar-color:#2a2a2a transparent}}
-
 /* ======================================================================
    17 · DESKTOP (OS) MODE
    The sidebar can't be full height inside a draggable window, so it lies
@@ -2683,7 +2677,6 @@ html.app-open .os,html.app-launching .os{display:none!important}
   .os[data-skin="mac"] .os-win{top:34px!important}
 }
 @media (prefers-reduced-motion:reduce){.os-wall::before{animation:none}}
-
 /* ======================================================================
    OS MODE — 2.0 refresh
    Two kinds of change only. The first block is a correctness pass that
@@ -2900,7 +2893,6 @@ html[data-blur="off"] .appbar,html[data-blur="off"] .modal-bg.show,html[data-blu
 @supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
   :root{--glass-bg:rgba(15,15,24,.97);--glass-bg2:rgba(21,21,33,.98)}
 }
-
 /* ======================================================================
    3 · BACKGROUND AND THEME LAYERS
    .bgfx is document-anchored light at the head of the page; its ::after is
@@ -2970,7 +2962,6 @@ html[data-fxlevel="off"] #fx{display:none!important}
   background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--a) 70%,transparent) 0 1px,transparent 1px 60px),repeating-linear-gradient(0deg,color-mix(in srgb,var(--b) 70%,transparent) 0 1px,transparent 1px 48px);
   -webkit-mask:linear-gradient(0deg,#000,transparent);mask:linear-gradient(0deg,#000,transparent);animation:gridmove 3s linear infinite}
 @keyframes gridmove{to{background-position:0 48px,0 48px}}
-
 /* ---------- Halloween scenery (copied from the main site) ---------- */
 .hw-deco{position:absolute;inset:0;pointer-events:none;overflow:hidden;contain:layout paint style;opacity:0;transition:opacity .8s ease}
 .hw-deco.in{opacity:1}
@@ -3024,7 +3015,6 @@ html[data-fxlevel="off"] #fx{display:none!important}
 #deco .grid3d{opacity:.28}
 @media(max-width:1000px){#deco .lights,#deco .rbar,#deco .hw-web.l{left:0}#deco .hw-pk.l{left:8px}#deco .dc{display:none}}
 html[data-fxlevel="off"] #deco .hw-bat,html[data-fxlevel="off"] #deco .hw-gh,html[data-fxlevel="off"] #deco .hw-em{display:none}
-
 /* ======================================================================
    4 · TYPOGRAPHY
    ====================================================================== */
@@ -3037,7 +3027,6 @@ html[data-fxlevel="off"] #deco .hw-bat,html[data-fxlevel="off"] #deco .hw-gh,htm
 .sec-h h3 i{background:var(--panel2);border-color:var(--line2);color:var(--tx2)}
 .sec-h a{height:30px;padding:0 11px;border-radius:30px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:var(--tx2)}
 .sec-h a:hover{border-color:var(--line3);background:rgba(255,255,255,.05);color:#fff}
-
 /* ======================================================================
    5 · SIDEBAR
    ====================================================================== */
@@ -3085,7 +3074,6 @@ html[data-fxlevel="full"] .tabs button:hover .ni{transform:translateX(0) scale(1
 .nbtn{border-radius:12px;color:var(--tx3)}
 .nbtn:hover{background:rgba(255,255,255,.045);border-color:var(--line2);color:#fff}
 .nbtn:hover svg{color:var(--ac-tx)}
-
 /* ======================================================================
    6 · TOP BAR AND SEARCH
    ====================================================================== */
@@ -3182,7 +3170,6 @@ html[data-fxlevel="full"] .holchip:not([hidden]){animation:chipIn .5s var(--spri
 @keyframes chipIn{from{opacity:0;transform:translateY(-6px) scale(.9)}}
 @media(max-width:1180px){.holchip b{display:none}}
 @media(max-width:560px){.holchip em{display:none}.holchip{padding:0 10px;width:40px;justify-content:center}}
-
 /* ======================================================================
    7 · CONTROLS
    ====================================================================== */
@@ -3244,7 +3231,6 @@ html[data-fxlevel="full"] .dd-pop.up.in{animation-name:ddInUp}
 
 /* press feedback picks up the accent */
 @keyframes pressRing{from{outline-color:color-mix(in srgb,var(--ac) 45%,transparent);outline-offset:-1px}to{outline-color:transparent;outline-offset:12px}}
-
 /* ======================================================================
    8 · CARDS
    ====================================================================== */
@@ -3334,7 +3320,6 @@ html[data-layout="tiles"] .ext{opacity:.9}
 .a-play{height:46px;padding:0 22px;border-radius:14px;color:#132007;background:linear-gradient(135deg,#bef264,#84cc16);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 12px 28px -12px rgba(163,230,53,.6)}
 .a-card:hover .a-play{background:linear-gradient(135deg,#d9f99d,#a3e635)}
-
 /* ======================================================================
    9 · DASHBOARD
    ====================================================================== */
@@ -3359,7 +3344,7 @@ html[data-layout="tiles"] .ext{opacity:.9}
 
 /* the main site: the one hero card on the page, glass over its own aurora */
 .feat{
-  gap:28px;padding:30px 32px;border-radius:28px;
+  gap:22px;padding:22px 24px;border-radius:24px;
   background:
     radial-gradient(620px 320px at 0% 0%,color-mix(in srgb,var(--a) 22%,transparent),transparent 65%),
     radial-gradient(520px 300px at 100% 100%,color-mix(in srgb,var(--b) 14%,transparent),transparent 65%),
@@ -3371,7 +3356,7 @@ html[data-layout="tiles"] .ext{opacity:.9}
 html[data-blur="off"] .feat{-webkit-backdrop-filter:none;backdrop-filter:none}
 .feat::after{background:radial-gradient(520px circle at var(--mx,70%) var(--my,0),color-mix(in srgb,var(--ac) 12%,transparent),transparent 64%)}
 .feat .fi{
-  width:88px;height:88px;border-radius:26px;position:relative;overflow:visible;background:transparent;
+  width:70px;height:70px;border-radius:22px;position:relative;overflow:visible;background:transparent;
   box-shadow:none;
 }
 .feat .fi svg{border-radius:26px;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 18px 40px -16px rgba(0,0,0,.9),0 0 0 6px color-mix(in srgb,var(--ac) 10%,transparent)}
@@ -3387,7 +3372,7 @@ html[data-fxlevel="full"] .feat .tagline i{animation:live 2.4s ease-in-out infin
 .feat p{color:var(--tx2)}
 .chips span{background:rgba(255,255,255,.045);border-color:var(--line2);color:var(--tx2);border-radius:30px;padding:5px 11px}
 .chips span svg{color:var(--ac-tx)}
-.feat .fa{min-width:236px;gap:10px}
+.feat .fa{min-width:190px;gap:10px}
 /* the main launch action: clear, not enormous */
 .feat .btn.pri,.feat .btn.pri.launch{
   height:50px;border-radius:15px;font-size:14.5px;font-weight:650;letter-spacing:-.01em;
@@ -3423,7 +3408,6 @@ html[data-fxlevel="full"] .feat .btn.pri:hover svg{transform:translate(2px,-2px)
 .qempty{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;border:1px dashed var(--line2);font-size:12.5px;color:var(--tx3)}
 .qempty svg{width:16px;height:16px;flex:none;color:var(--tx4)}
 @media(max-width:820px){.quick{grid-template-columns:1fr}}
-
 /* ======================================================================
    10 · TILES
    ====================================================================== */
@@ -3447,7 +3431,6 @@ html[data-fxlevel="full"] .feat .btn.pri:hover svg{transform:translate(2px,-2px)
 .opt .ic{background:var(--ac-soft);border-color:color-mix(in srgb,var(--ac) 26%,transparent);color:var(--ac-tx)}
 .foot{border-top:1px solid var(--line)}
 .tqq{background:var(--panel)}
-
 /* ======================================================================
    11 · SETTINGS
    ====================================================================== */
@@ -3525,7 +3508,6 @@ html[data-fxlevel="full"] .tt:hover{transform:translateY(-3px);box-shadow:0 16px
 .tt .now{display:none}
 html[data-fxlevel="full"] .tt{animation:ttIn .4s var(--ease) both;animation-delay:calc(min(var(--i,0),20) * 16ms)}
 @keyframes ttIn{from{opacity:0;transform:translateY(8px) scale(.98)}}
-
 /* ======================================================================
    12 · DIALOGS AND FLOATING UI
    ====================================================================== */
@@ -3562,7 +3544,6 @@ html[data-fxlevel="full"] .toast{animation:toastIn .42s var(--spring),tout .25s 
 #timePop{position:absolute;border-radius:20px;background:var(--glass-bg2);border:1px solid var(--glass-line)}
 .tp-opt[aria-checked="true"] i{background:var(--ac-grad)}
 .tp-chips button.on{background:var(--ac-soft);border-color:var(--ac-line)}
-
 /* ======================================================================
    13 · VIEWER, QUICK PAUSE, BOOT
    ====================================================================== */
@@ -3586,7 +3567,6 @@ html[data-fxlevel="full"] .toast{animation:toastIn .42s var(--spring),tout .25s 
 #boot .bbar i{background:var(--ac-grad);box-shadow:0 0 12px var(--ac-glow)}
 html[data-fxlevel="full"] #boot .bring{animation:bootPulse 1.8s ease-in-out infinite}
 @keyframes bootPulse{50%{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 0 14px color-mix(in srgb,var(--ac) 6%,transparent),0 20px 60px -12px var(--ac-glow)}}
-
 /* ======================================================================
    14 · TAB BAR (phones and tablets)
    ====================================================================== */
@@ -3626,7 +3606,6 @@ html[data-fxlevel="full"] #boot .bring{animation:bootPulse 1.8s ease-in-out infi
   .trouble{bottom:calc(14px + var(--mbar))}
 }
 @media(max-width:380px){.mtabs button b{font-size:9.5px}.mtabs{left:6px;right:6px}}
-
 /* ======================================================================
    15 · FIRST-RUN TOUR
    ====================================================================== */
@@ -3701,7 +3680,6 @@ html[data-fxlevel="full"] .ob-logo{animation:obFloat 4s ease-in-out infinite}
 .ob-card.sheet{left:12px!important;right:12px!important;width:auto;bottom:calc(12px + var(--safeB));top:auto;border-radius:24px}
 .ob-card.sheet.top{top:calc(12px + var(--safeT));bottom:auto}
 html.ob-open #timeWrap{visibility:hidden}
-
 /* ======================================================================
    16 · MOTION
    Off is off; Subtle is short and restrained; Full gets the richer moves.
@@ -3724,7 +3702,6 @@ html.page-hidden .bgfx::after{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){
   html:not(.fx-override) .bgfx::after{animation:none}
 }
-
 /* ======================================================================
    17 · RESPONSIVE
    ====================================================================== */
@@ -3772,7 +3749,6 @@ html.page-hidden .bgfx::after{animation-play-state:paused}
 /* never sideways */
 html,body{max-width:100%}
 .quick,.qpanel,.hero3,.h3-stats{min-width:0;max-width:100%}
-
 /* ======================================================================
    18 · DESKTOP MODE
    ====================================================================== */
@@ -3782,7 +3758,6 @@ html.os-mode .tabs button .ni{width:26px;height:26px}
 html.os-mode .ind{display:none}
 html.os-mode .feat{-webkit-backdrop-filter:none;backdrop-filter:none}
 html.os-mode #fx,html.os-mode #deco,html.os-mode .bgx{display:none!important}
-
 </style>
 <style id="css-v31" media="all">
 /* ======================================================================
@@ -3834,7 +3809,6 @@ html[data-blur="off"]{
   --gl-blur:0px;--gl-spec:0;
   --panel:#11111a;--panel2:#161621;
 }
-
 /* ---------- 2 · page and background ---------- */
 /* the stage clips the section on its way out, so it can never add scroll
    height or a sideways scrollbar for the instant it exists */
@@ -3860,7 +3834,6 @@ body::after{opacity:.045}
 html[data-fxlevel="subtle"] .bgfx::after{animation-duration:60s}
 /* anything covering the launcher stops the scenery behind it */
 html.covered .bgfx::after,html.covered #deco *,html.covered .feat .fi::after,html.covered .loadnote .ln-i svg{animation-play-state:paused!important}
-
 /* ---------- 3 · liquid glass ---------- */
 /* The recipe: a tinted body, a sheen that is brighter at the top edge, a
    bright inner lip and a darker lower one (the thickness of the pane), a
@@ -3914,7 +3887,6 @@ html[data-blur="off"] .feat{background:
     radial-gradient(620px 320px at 0% 0%,color-mix(in srgb,var(--a) 16%,transparent),transparent 65%),
     linear-gradient(160deg,#1a1a28,#111119)}
 html[data-blur="off"] .feat::before,html[data-blur="off"] .modal::before,html[data-blur="off"] .dd-pop::before{opacity:.4}
-
 /* ---------- 4 · sidebar ---------- */
 /* the marker is the highlight itself: one glass pill that slides */
 .tabs .ind{
@@ -3958,7 +3930,6 @@ html[data-fxlevel="full"] .dd-pop.up.in{animation-name:ddInUp}
 @keyframes ddInUp{from{opacity:0;transform:translateY(6px) scale(.965)}}
 .dd-o{transition:background .14s,color .14s}
 .dd-t .dd-cv{transition:transform .32s var(--ease-out)}
-
 /* ---------- 7 · cards and panels ---------- */
 .card{transition:background var(--t2),border-color var(--t2),transform .42s var(--ease-out),box-shadow .42s var(--ease-out)}
 /* a hairline rim, brighter along the top edge, for depth at rest */
@@ -4011,7 +3982,6 @@ html[data-fxlevel="off"] .setnav .sni{transition:none}
 .setrow{transition:opacity .25s var(--ease)}
 .setrow.dim,.ck-pick.dim{opacity:.5}
 .setrow.dim:hover,.ck-pick.dim:hover{opacity:.85}
-
 /* ---------- 9 · motion: sections and settings ---------- */
 html[data-fxlevel="subtle"]{--mv:8px}
 html[data-fxlevel="full"]{--mv:18px}
@@ -4034,7 +4004,6 @@ html[data-fxlevel="full"] .setpane.on .grpset:nth-child(n+4){animation-delay:.11
 @media(prefers-reduced-motion:reduce){html:not(.fx-override) .setpane.on,html:not(.fx-override) .setpane.on .grpset{animation:none!important}}
 /* theme changes cross-fade (View Transitions) */
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.46s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
-
 /* ---------- 10 · viewer, Quick Pause, dialogs, toasts ---------- */
 #viewer.show{animation:vwIn .3s var(--ease-out) both}
 #viewer.closing{animation:vwOut .2s var(--ease) forwards;pointer-events:none}
@@ -4074,7 +4043,6 @@ html[data-fxlevel="full"] .toast{animation:toastIn .46s var(--ease-out),tout .28
 #boot{transition:opacity .4s var(--ease),visibility 0s .4s}
 #boot .bw{transition:transform .5s var(--ease-out),opacity .35s}
 #boot.done .bw{transform:translateY(-6px) scale(.985);opacity:0}
-
 /* ---------- 11 · the ripple ----------
    The wavefront takes the theme's light (--rip, written by rippleTint) and is
    screened onto the background rather than painted over it, so it brightens
@@ -4105,7 +4073,6 @@ html[data-fxlevel="full"] .toast{animation:toastIn .46s var(--ease-out),tout .28
 }
 #dotglow{background:radial-gradient(closest-side circle,rgba(var(--rip),.085),rgba(var(--rip),.032) 36%,rgba(var(--rip),.009) 62%,transparent 78%)}
 html.covered #wavefx,html.covered #dotglow{visibility:hidden}
-
 /* ---------- 12 · website cloaks ---------- */
 /* the cloak screen: the real website, full-screen, under a slim neutral bar */
 #cloakv{
@@ -4180,7 +4147,6 @@ html[data-fxlevel="full"] .ck-t:hover{transform:translateY(-2px)}
 .ck-tab i{flex:none;display:grid;place-items:center;width:16px;height:16px;color:#8a8a96}
 .ck-tab i svg{width:10px;height:10px;stroke-width:2.6}
 .ck-bi{width:16px;height:16px;border-radius:4px;background:#fff;padding:1px;object-fit:contain}
-
 /* ---------- 13 · responsive ---------- */
 @media(max-width:900px){
   .setnav .sni{border-radius:11px}
@@ -4317,7 +4283,6 @@ html[data-blur="off"] .hub-ic::after{display:none}
 }
 html[data-fxlevel="off"] .card:hover,html[data-fxlevel="off"] .card:active{transform:none}
 @media(prefers-reduced-motion:reduce){html:not(.fx-override) .card:hover,html:not(.fx-override) .card:active{transform:none}}
-
 /* ======================================================================
    CHRISTMAS — a whole Christmas night behind the launcher (see christmas.js)
    Behind the frosted glass everything is drawn once. The few things that move back
@@ -4570,7 +4535,6 @@ html[data-theme="xmas"] .card:hover{box-shadow:var(--lg-edge2),0 22px 44px -22px
 /* the loading note is one panel, so it can afford a real lens like the featured card */
 .loadnote{-webkit-backdrop-filter:blur(calc(var(--gl-blur) * .7)) saturate(170%);backdrop-filter:blur(calc(var(--gl-blur) * .7)) saturate(170%)}
 html[data-blur="low"] .loadnote,html[data-blur="off"] .loadnote{-webkit-backdrop-filter:none;backdrop-filter:none}
-
 /* Christmas: the glass catches red on one corner and green on the other */
 html[data-theme="xmas"]{
   --lg-caustic:radial-gradient(120% 90% at 0% 0%,rgba(255,77,90,.15),transparent 60%),radial-gradient(90% 70% at 100% 100%,rgba(61,220,132,.12),transparent 62%);
@@ -4585,7 +4549,6 @@ html.xm-side:not([data-blur="off"]) .nav{
     var(--lg-gloss),
     linear-gradient(180deg,rgba(9,8,13,.84),rgba(5,8,9,.72) 58%,rgba(5,8,9,.52));
 }
-
 /* ======================================================================
    3.2 — SURGE AI FEATURE CARD + WHAT'S NEW
    Its own colours (cyan → indigo → violet) so it reads as "AI", not as a game.
@@ -4792,22 +4755,10 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
 </script>
 </head>
 <body>
-<!-- data-bgl marks a background layer. Every layer in this block is as tall
-     as the whole document and scrolls with it, and pageMeasure() skips
-     anything carrying this attribute when it works out how tall the page is —
-     otherwise these layers would be measuring themselves. #wavefx clips, and
-     carries the pointer light, so that light can never push the page taller
-     than it already is either. -->
 <div class="bgfx" data-bgl aria-hidden="true"></div>
-<!-- The signature dot field. Painted once per size change, never per frame. -->
-<!-- 3.1: the canvas sits in a clip that is exactly as tall as the page, and the
-     canvas itself only ever grows. Moving to a shorter section just shortens
-     the clip — a style change — instead of rebuilding tens of thousands of
-     dots on every navigation. -->
 <div id="dotclip" data-bgl aria-hidden="true"><canvas id="dots" aria-hidden="true"></canvas></div>
 <div id="wavefx" data-bgl aria-hidden="true"><div id="dotglow" aria-hidden="true"></div></div>
 
-<!-- The clock in the corner, and the date changer behind it. -->
 <div id="timeWrap" hidden>
   <button id="timeChip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Clock and date">
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
@@ -4834,18 +4785,12 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
     </div>
   </div>
 </div>
-<!-- Theme layers. .bgx is the theme's painted overlay and is document-tall
-     like the rest; #fx (seasonal particles) and #deco (hanging scenery) stay
-     fixed to the viewport. All three are background and none of them may be
-     measured. In 3.0 they belong to the Modern design and are driven by the
-     holiday / theme engine. -->
+
 <div class="bgx" id="bgx" data-bgl aria-hidden="true"></div>
 <canvas id="fx" data-bgl aria-hidden="true"></canvas>
 <div id="deco" data-bgl aria-hidden="true"></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<!-- Quick Pause: a neutral, launcher-branded screen. No portal, no sign-in form,
-     no impersonation of anything, and no claim to hide activity from anyone. -->
 <div id="qpause" role="dialog" aria-modal="true" aria-labelledby="qpTitle" aria-hidden="true">
   <div class="qp-amb" aria-hidden="true"></div>
   <div class="qp-dots" aria-hidden="true"></div>
@@ -4853,13 +4798,12 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
   <div class="qp-in">
     <div class="qp-lg" id="qpLogo"></div>
     <h2 id="qpTitle">Launcher paused</h2>
-    <p>Itsukis Chat Hub Launcher is paused. Everything you had open is still here &mdash; your place, your favorites and anything loading in another tab.</p>
+    <p>Boingz Hub is paused. Everything you had open is still here &mdash; your place, your favorites and anything loading in another tab.</p>
     <button class="qp-btn" id="qpResume" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5Z"/></svg>Resume launcher</button>
     <div class="qp-hint">or press <kbd id="qpKey">K</kbd> &middot; <kbd>Esc</kbd></div>
   </div>
 </div>
 
-<!-- Open in separate tab -->
 <div class="modal-bg" id="stBg">
   <div class="modal" id="stBox" role="dialog" aria-modal="true" aria-labelledby="stTitle">
     <button class="m-x" id="stX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -4874,7 +4818,6 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
   </div>
 </div>
 
-<!-- Popup blocked -->
 <div class="modal-bg" id="pbBg">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pbTitle">
     <button class="m-x" id="pbX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -4889,18 +4832,16 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
   </div>
 </div>
 
-<!-- Chat Hub launch status -->
 <div class="modal-bg" id="modeBg">
   <div class="modal" id="modeBox" role="dialog" aria-modal="true" aria-labelledby="modeTitle">
     <button class="m-x" id="modeX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div class="mi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 2.3 5.5 6 5.5 10.2L12 17l-5.5-3.8C6.5 9 8.5 5.3 12 3Zm0 5.2v.01M8.6 17.4c-1 1-1.4 2.4-1.3 4.1 1.7.1 3.1-.3 4.1-1.3m1.2 0c1 1 2.4 1.4 4.1 1.3.1-1.7-.3-3.1-1.3-4.1"/></svg></div>
-    <h2 id="modeTitle">Launching Itsuki&rsquo;s Chat Hub</h2>
+    <h2 id="modeTitle">Launching Boingz Hub</h2>
     <p>Fetching the newest version of the site. This only takes a moment.</p>
     <div class="mode-status" id="modeStatus" role="status" aria-live="polite"><span class="spinr"></span><span id="modeStatusTxt">Loading…</span><button id="modeRetry" type="button" hidden>Try again</button></div>
   </div>
 </div>
 
-<!-- viewer: a game, app, hub or proxy running inside the launcher -->
 <div id="viewer" role="dialog" aria-modal="true" aria-label="Viewer">
   <div class="vbar">
     <button class="vb cl" id="vClose" type="button" aria-label="Back to the launcher"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5 8.5 12l6.5 6.5"/></svg><span class="lb">Back</span></button>
@@ -4908,7 +4849,6 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
     <button class="vb" id="vReload" type="button" aria-label="Reload"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.6-5.7M19.5 4.5V9H15"/></svg><span class="lb">Reload</span></button>
     <button class="vb" id="vFull" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9V4.5H9m6 0h4.5V9m0 6v4.5H15m-6 0H4.5V15"/></svg><span class="lb">Fullscreen</span></button>
     <button class="vb" id="vTab" type="button" aria-label="Open in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-8.5 8.5M18 14.5V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.5"/></svg><span class="lb">New tab</span></button>
-    <!-- everything else lives behind this, so the bar still reads on a phone -->
     <span class="vb-more" id="vMoreHost"></span>
   </div>
   <button class="vb vexit" id="vExit" type="button">Show bar</button>
@@ -4922,11 +4862,6 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
       <div class="vl-act" id="vLoadAct"></div>
     </div>
   </div>
-  <!-- The escape hatch. A browser will not tell a page whether the site in
-       its iframe actually rendered — see vHint in the script — so when a
-       plain URL is being shown this appears a few seconds in, offering the
-       one thing that always works. It is small, it sits out of the way, and
-       it goes away on its own. -->
   <div class="vhint" id="vHint" hidden>
     <span>Nothing showing?</span>
     <button class="btn pri sm" id="vHintTab" type="button">Open in new tab</button>
@@ -4935,19 +4870,16 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
   <iframe id="vFrame" title="Viewer" allow="fullscreen; clipboard-read; clipboard-write; autoplay; microphone; camera; geolocation; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-<!-- loading screen -->
 <div id="boot" aria-hidden="true">
   <div class="bw">
     <div class="bring" id="bootImg"></div>
-    <h1>Itsukis Chat Hub Launcher</h1>
+    <h1>Boingz Hub</h1>
     <div class="bbar"><i></i></div>
     <p id="bootMsg">Getting things ready…</p>
   </div>
 </div>
 
 <div class="shell">
-  <!-- inside .shell on purpose: .shell is a stacking context, so a scrim left
-       outside it would paint over the sidebar instead of under it -->
   <div class="navscrim" id="navscrim"></div>
   <nav class="nav" id="nav" aria-label="Sections"></nav>
   <div class="main">
@@ -4960,7 +4892,6 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
       <section class="sv" id="s-set" aria-label="Settings"></section>
     </main>
   </div>
-  <!-- phones and tablets: the five sections as a tab bar along the bottom -->
   <nav class="mtabs" id="mtabs" aria-label="Sections"></nav>
 </div>
 <div class="pop" id="pop" hidden></div>
@@ -4972,26 +4903,8 @@ html[data-fxlevel="off"] .ai-demo{transform:none}
 /* a copy of this page, taken before anything renders, so the separate-tab
    window has a full offline fallback if GitHub can't be reached */
 const SRC='<!DOCTYPE html>'+document.documentElement.outerHTML;
-
 /* ======== js_dl.js ======== */
 function downloadText(name,text,mime){const b=new Blob([text],{type:mime||'text/html'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
-const LOADER="<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Itsukis Chat Hub Launcher<\/title>\n<link rel=\"icon\" type=\"image/png\" href=\"https://aniitsukicoded.github.io/backups/icon.png\">\n<style>\n  *{box-sizing:border-box;margin:0;padding:0}\n  html,body{height:100%}\n  body{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;text-align:center;padding:24px;\n    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#eef0ff;-webkit-font-smoothing:antialiased;\n    background:radial-gradient(900px 600px at 12% -8%,rgba(150,70,255,.34),transparent 58%),radial-gradient(800px 560px at 96% 6%,rgba(255,110,30,.22),transparent 58%),linear-gradient(160deg,#0d0714,#170b24 45%,#22101a)}\n  .ring{width:54px;height:54px;border-radius:50%;border:4px solid rgba(255,255,255,.12);border-top-color:#ff7a1a;border-right-color:#a855ff;animation:spin .8s linear infinite}\n  @keyframes spin{to{transform:rotate(360deg)}}\n  h1{font-size:20px;font-weight:700;background:linear-gradient(135deg,#ff7a1a,#a855ff);-webkit-background-clip:text;background-clip:text;color:transparent}\n  p{font-size:14px;color:#9a9dc4;max-width:340px;line-height:1.5}\n  .err .ring{display:none}\n  button,a.btn{margin-top:6px;display:none;padding:11px 22px;border:0;border-radius:12px;font:inherit;font-weight:600;font-size:14px;color:#fff;text-decoration:none;cursor:pointer;\n    background:linear-gradient(135deg,#ff7a1a,#9a3df0);box-shadow:0 6px 18px rgba(255,110,20,.3)}\n  .err button,.err a.btn{display:inline-block}\n<\/style>\n<\/head>\n<body id=\"b\">\n  <div class=\"ring\"><\/div>\n  <h1 id=\"t\">Loading launcher...<\/h1>\n  <p id=\"m\">Grabbing the latest version.<\/p>\n  <button id=\"retry\" type=\"button\">Try again<\/button>\n  <a class=\"btn\" id=\"raw\" href=\"https://github.com/jace01b-web/ICH-launcher-site/blob/main/index.html\" target=\"_blank\" rel=\"noopener\">Open on GitHub<\/a>\n\n<script>\n(function(){\n  // The real launcher lives in this repo file. Update it there and every copy of this loader picks it up.\n  var URL_ = 'https://raw.githubusercontent.com/jace01b-web/ICH-launcher-site/main/index.html';\n  var CACHE_KEY = 'ich.launcherCache';   // last good copy, used if GitHub can't be reached\n  var TIMEOUT_MS = 8000;\n\n  function $(id){ return document.getElementById(id); }\n\n  function run(html){\n    document.open();\n    document.write(html);\n    document.close();\n  }\n\n  function fail(){\n    $('b').classList.add('err');\n    $('t').textContent = \"Couldn't load the launcher\";\n    $('m').textContent = 'Check your connection and try again. If GitHub is blocked on this network, that would explain it.';\n  }\n\n  function fromCache(){\n    try {\n      var c = localStorage.getItem(CACHE_KEY);\n      if (c && c.indexOf('<html') !== -1){ run(c); return true; }\n    } catch(_){}\n    return false;\n  }\n\n  function load(){\n    $('b').classList.remove('err');\n    $('t').textContent = 'Loading launcher...';\n    $('m').textContent = 'Grabbing the latest version.';\n\n    var ctrl = window.AbortController ? new AbortController() : null;\n    var timer = setTimeout(function(){ if (ctrl) ctrl.abort(); }, TIMEOUT_MS);\n\n    // Unique query string so GitHub's raw cache never serves an old copy.\n    fetch(URL_ + '?v=' + Date.now(), { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })\n      .then(function(r){\n        if (!r.ok) throw new Error('HTTP ' + r.status);\n        return r.text();\n      })\n      .then(function(html){\n        clearTimeout(timer);\n        if (html.indexOf('<html') === -1) throw new Error('Unexpected response');\n        try { localStorage.setItem(CACHE_KEY, html); } catch(_){}\n        run(html);\n      })\n      .catch(function(){\n        clearTimeout(timer);\n        if (!fromCache()) fail();\n      });\n  }\n\n  $('retry').onclick = load;\n  load();\n})();\n<\/script>\n<\/body>\n<\/html>\n";   // the page lives in src/assets/loader.html
-/* The downloadable loader is a static document, so the tab name and icon are
-   stamped into it at download time. Without this it is the one place that
-   would still show stock branding while every other step of a launch — the
-   launcher tab, the splash, the about:blank document — shows the user's own,
-   which is exactly the halfway identity change this is meant to avoid. Its
-   icon also stops being a network fetch, so the loader shows the right icon
-   even on a connection that can't reach GitHub. */
-function loaderDoc(){
-  try{
-    return LOADER
-      .replace('<title>Itsukis Chat Hub Launcher</title>','<title>'+esc(tabTitle())+'</title>')
-      .replace('<link rel="icon" type="image/png" href="https://aniitsukicoded.github.io/backups/icon.png">',
-               '<link rel="icon" type="image/svg+xml" href="'+tabIcon()+'">');
-  }catch(_){return LOADER}
-}
-const dlLauncher=()=>{downloadText('itsukis-launcher-loader.html',loaderDoc());try{toast('Auto-updating launcher downloaded')}catch(_){}};
 const slug=n=>String(n||'app').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'app';
 function wrapHtml(name,url){return '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(name)+'</title><style>html,body{margin:0;height:100%;background:#000}iframe{border:0;width:100%;height:100%}</style></head><body><iframe src="'+esc(url)+'" allow="fullscreen; clipboard-read; clipboard-write; autoplay; microphone; camera; geolocation; encrypted-media" allowfullscreen></iframe></body></html>'}
 async function dlApp(name,url,text){
@@ -5002,7 +4915,6 @@ async function dlApp(name,url,text){
     downloadText(slug(name)+'.html',wrapHtml(name,url));toast('Saved a shortcut page (the site blocks direct download)');
   }
 }
-
 /* ======== js_helpers.js ======== */
 /* ===================== helpers ===================== */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -5059,7 +4971,6 @@ function toast(msg,type){
   const t=document.createElement('div');t.className='toast '+(type||'ok');t.innerHTML='<i></i>'+esc(msg);
   toasts.appendChild(t);setTimeout(()=>t.remove(),3300);return t;
 }
-
 /* ======== js_config.js ======== */
 const MAIN_APP={
   name:"Itsuki's Chat Hub",
@@ -5067,7 +4978,6 @@ const MAIN_APP={
   repo:{o:'jace01b-web',r:'itsukis-chat-hub-obfuscated',b:'main',file:'launch.html'}
 };
 const ICON=window.__ICON;   // embedded so school filters can't block the image
-
 /* ======== js_updates.js ======== */
 /* ===================== UPDATE LOG =====================
    To announce an update: add a new entry at the TOP of UPDATES. That's all.
@@ -5091,7 +5001,6 @@ const UPDATES=[
 const LVER=UPDATES[0].v;                          /* the launcher's version everywhere comes from here */
 /* ======== js_svgic.js ======== */
 const svgIc=(bg,t)=>'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="'+bg+'"/><text x="32" y="46" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#fff">'+t+'</text></svg>');
-
 /* ======== js_ui_a1.js ======== */
 /* ===================== DESIGN =====================
    3.0: the redesigned Modern interface is the only design. Classic is gone as
@@ -5193,26 +5102,36 @@ function reduceEarly(){
 }
 
 /* ===================== BRANDING =====================
-   An original ICH mark: black disc, white conversation bubble, two dots.
-   Drawn as SVG so it is crisp at 16, 32, 48, 64 and 128px, and so it never
-   depends on the network. `solid` drops the dots for the smallest sizes. */
+   Boingz Hub branding.
+   Keep the original ichMark() and ICH_FAVICON names so existing
+   references throughout the site continue working.
+*/
+
+/* Main Boingz Hub mark */
 function ichMark(opts){
   opts=opts||{};
-  const solid=!!opts.solid,id='g'+Math.random().toString(36).slice(2,8);
-  return '<svg viewBox="0 0 64 64" role="img" aria-label="'+esc(opts.label||'ICH')+'" xmlns="http://www.w3.org/2000/svg">'
-   +'<defs><radialGradient id="'+id+'" cx="34%" cy="26%" r="78%">'
-     +'<stop offset="0" stop-color="#232334"/><stop offset=".55" stop-color="#0d0d13"/><stop offset="1" stop-color="#000"/>'
-   +'</radialGradient></defs>'
-   +'<circle cx="32" cy="32" r="32" fill="url(#'+id+')"/>'
-   +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
-   +(solid?'':'<circle cx="25.5" cy="30" r="3.9" fill="#0a0a10"/><circle cx="38.5" cy="30" r="3.9" fill="#0a0a10"/>')
-   +'</svg>';
+  const solid=!!opts.solid;
+
+  const mark = solid
+    ? '<path fill="#fff" d="M14 12h10l18 23V12h9v40H41L23 29v23h-9Z"/>'
+    : '<path fill="#fff" d="M14 12h10l18 23V12h9v40H41L23 29v23h-9Z"/>';
+
+  return '<svg viewBox="0 0 64 64" role="img" aria-label="'
+    +esc(opts.label||'Boingz Hub')
+    +'" xmlns="http://www.w3.org/2000/svg">'
+    +mark
+    +'</svg>';
 }
+
+/* Boingz Hub favicon */
 const ICH_FAVICON='data:image/svg+xml,'+encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
- +'<circle cx="32" cy="32" r="32" fill="#09090e"/>'
- +'<path fill="#fff" d="M21 15h22a9 9 0 0 1 9 9v12a9 9 0 0 1-9 9H31.6l-8.2 6.4A1.6 1.6 0 0 1 20.8 50v-5.4A9 9 0 0 1 12 35.6V24a9 9 0 0 1 9-9Z"/>'
- +'<circle cx="25.5" cy="30" r="4.2" fill="#09090e"/><circle cx="38.5" cy="30" r="4.2" fill="#09090e"/></svg>');
+  +'<rect x="3" y="3" width="58" height="58" rx="15" fill="#09090e"/>'
+  +'<path d="M15 16h9l17 22V16h8v32h-9L23 26v22h-8Z"'
+  +' fill="none" stroke="#fff" stroke-width="3.2"'
+  +' stroke-linecap="square" stroke-linejoin="miter"/>'
+  +'</svg>'
+);
 
 /* ---- icon set: one place, so every control uses the same line weight ---- */
 const PATHS={
@@ -5269,6 +5188,7 @@ const PATHS={
   bell:'M12 4a5.5 5.5 0 0 1 5.5 5.5c0 4 1.5 5.5 1.5 5.5H5s1.5-1.5 1.5-5.5A5.5 5.5 0 0 1 12 4Zm-2 14.5a2 2 0 0 0 4 0',
   tab:'M4.5 6.5h5l1.5 2h8.5v9a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5Zm11 4v6m-3-3h6'
 };
+
 /* The size and stroke go on as presentation attributes, which any CSS rule still
    overrides. Without them an inline <svg> with only a viewBox renders 0x0 (or as a
    black blob) wherever no rule happens to size it. */
@@ -5278,14 +5198,14 @@ function svgi(n,cls){
    +' stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
    +(cls?' class="'+cls+'"':'')+' aria-hidden="true"><path d="'+d+'"/></svg>';
 }
+
 /* section-heading icons (Classic used emoji here; 3.0 always uses the icon set) */
 const modeIc=name=>svgi(name);
-
 /* ===================== TAB IDENTITY =====================
    The launcher tab says what this actually is, unless the user types their own
    name for it. (3.1's website cloaks — see WEBSITE CLOAKS — change the title
    and icon of launched app tabs only; they never imitate a page's content.) */
-const APP_TITLE='Itsukis Chat Hub Launcher';
+const APP_TITLE='Boingz Hub Launcher';
 const tabName=()=>String(store.get('tabName','')||'').trim();
 const tabTitle=()=>tabName()||APP_TITLE;
 
@@ -5350,7 +5270,6 @@ function applyTabIdentity(){
     document.head.appendChild(l);
   }catch(_){}
 }
-
 /* ===================== EFFECTS =====================
    off | subtle | full (default). `prefers-reduced-motion` forces off unless the
    user has explicitly asked for more, and animations stop while the tab is hidden.
@@ -5384,11 +5303,9 @@ function applyEffects(){
 document.addEventListener('visibilitychange',()=>{
   ROOT.classList.toggle('page-hidden',document.hidden);
 });
-
 /* ======== js_delay.js ======== */
 const DELAY_REC=6;                                    // recommended seconds
 const loadDelay=()=>{const v=Number(store.get('delay',DELAY_REC));return(isFinite(v)&&v>=0?Math.min(v,60):DELAY_REC)*1000};
-
 /* ======== js_data.js ======== */
 /* Same list the main site shows in Hubs & Tools. Everything here opens straight from the launcher. */
 /* built-in file lists for the multi-file games: the last-resort backup if GitHub and jsDelivr are both unreachable. Normally the live list is used. */
@@ -5455,7 +5372,6 @@ const HUB_COLORS={
   purple:{bg:'rgba(168,85,247,.16)',fg:'#c084fc'},black:{bg:'rgba(255,255,255,.08)',fg:'#e2e8f0'},
   grey:{bg:'rgba(148,163,184,.16)',fg:'#cbd5e1'},amber:{bg:'rgba(245,158,11,.16)',fg:'#fbbf24'}
 };
-
 /* ======== js_holidays.js ======== */
 /* ===================== HOLIDAYS =====================
    Each returns {s:start, e:end(inclusive), p:peak day}. The auto theme uses whichever holiday you are inside
@@ -5532,7 +5448,6 @@ function rangeLabel(k){
   const same=h.s.getMonth()===h.e.getMonth();
   return fm(h.s,{month:'short',day:'numeric'})+' – '+(same?h.e.getDate():fm(h.e,{month:'short',day:'numeric'}));
 }
-
 /* ===================== THEMES =====================
    a/b/c = accent colours, g1/g2 = background, x = extra background overlay, m = greeting,
    dc = corner decorations, hang = hanging decorations [emoji,x%,length,size], lights = string-light colours,
@@ -5568,7 +5483,6 @@ const EVERYDAY=['default','ocean','sunset','sakura','aurora','neon'];
 /* order holidays by when they next happen, so the picker reads like a calendar */
 function holidayOrder(){return HOLIDAYS.slice().sort((a,b)=>{const x=nearest(a),y=nearest(b);return(x?+x.s:9e15)-(y?+y.s:9e15)})}
 const themeLabel=k=>EVERYDAY.includes(k)?'Everyday':rangeLabel(k);
-
 /* ======== js_fx.js ======== */
 /* ===================== PARTICLE ENGINE (canvas) ===================== */
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -5671,7 +5585,6 @@ function fxSet(cfg){
 /* 2.0: resize is handled by the single rAF-throttled listener in the UI layer. */
 function fxWake(){if(FX.cfg&&!FX.raf&&!document.hidden&&!ROOT.classList.contains('covered')){FX.last=performance.now();FX.raf=requestAnimationFrame(fxFrame)}}
 document.addEventListener('visibilitychange',fxWake);
-
 /* ===================== DECORATIONS ===================== */
 let hwBurstOn=false;
 function buildDeco(t){
@@ -5690,7 +5603,6 @@ function hwBurst(){
   const em=['🎃','🦇','👻','🕸️','🍬','💀'];
   for(let i=0;i<22;i++){const e=document.createElement('b');e.className='hw-pop';e.style.cssText='--x:'+(20+Math.random()*60)+'vw;--y:'+(55+Math.random()*25)+'vh;--dx:'+((Math.random()-.5)*220)+'px;--r:'+((Math.random()-.5)*80)+'deg;animation-delay:'+(Math.random()*.35)+'s;font-weight:400';e.textContent=em[i%em.length];document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
 }
-
 function hwBuild(){
   const r=(a,b)=>(a+Math.random()*(b-a)).toFixed(2);
   const web='<svg viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 0L120 0M0 0L0 120M0 0L100 60M0 0L60 100M0 0L115 25M0 0L25 115"/><path d="M0 30Q18 18 30 0M0 55Q32 36 55 0M0 82Q50 58 82 0M0 110Q70 82 110 0"/></g></svg>';
@@ -6187,7 +6099,6 @@ addEventListener('resize',()=>{
   if(rzT)return;
   rzT=requestAnimationFrame(()=>{rzT=0;segs.forEach(s=>s.place());ind();try{setInd()}catch(_){}if(FX.cfg){fxResize();FX.P.forEach(p=>{if(p.x>FX.W)p.x=rnd(0,FX.W)})}});
 },{passive:true});
-
 /* ===================== CUSTOM DROPDOWN =====================
    A replacement for <select>. One panel exists for the whole document and is
    lent to whichever dropdown is open, so opening one is a reflow of a few
@@ -6432,7 +6343,6 @@ addEventListener('resize',()=>{if(DD.cur)ddPlace()},{passive:true});
 /* A section change replaces the markup the trigger lives in. Without this the
    panel would be left floating next to a button that no longer exists. */
 function ddCheck(){if(DD.cur&&!DD.cur.el.isConnected)ddClose(true)}
-
 /* ===================== THEME ENGINE ===================== */
 let curKey=null,decoTimer=0,curRes=null;
 /* Accent: "theme" (the 3.0 default) takes its colour from whatever theme is on,
@@ -6639,7 +6549,6 @@ function refreshThemeUI(){
   const tg=$('#tah');if(tg){const on=autoHol();tg.classList.toggle('on',on);tg.setAttribute('aria-checked',on)}
   holChip();
 }
-
 /* ===================== NAVIGATION ===================== */
 const TABS=[['home','home','🏠','Home'],['lib','games','🎮','Games'],['px','globe','🌐','Proxies'],['favs','star','⭐','Favorites'],['set','cog','⚙️','Settings']];
 const ORD=TABS.map(t=>t[0]);
@@ -6652,20 +6561,18 @@ function renderNav(){
       +'<b>'+n+'</b>'+(k==='favs'?'<em id="fb"></em>':'')+'</button>').join('')
    +'</div>';
   nav.innerHTML='<div class="brand"><span class="bi">'+ichMark({label:'ICH'})+'</span>'
-    +'<span class="bt"><b>Itsukis Chat Hub</b><small>Launcher '+LVER+'</small></span></div>'
+    +'<span class="bt"><b>Boingz Hub</b><small>Launcher '+LVER+'</small></span></div>'
     +'<div class="nlabel">Library</div>'+tabsHtml
     +'<div class="nspace"></div>'
     +'<div class="nfoot">'
       +'<button class="nbtn" id="navTab" type="button">'+svgi('tab')+'<span>Open in separate tab</span></button>'
       +'<button class="nbtn" id="navCloak" type="button" hidden><img class="nck" id="navCkIc" alt="" width="17" height="17"><span id="navCkTx">Show cloak</span><s><kbd id="navCloakKey"></kbd></s></button>'
       +'<button class="nbtn" id="navPause" type="button">'+svgi('pause')+'<span>Quick Pause</span><s><kbd id="navPauseKey"></kbd></s></button>'
-      +'<button class="nbtn" id="navDl" type="button">'+svgi('dl')+'<span>Download launcher</span></button>'
     +'</div>';
   $('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){go(b.dataset.s);closeDrawer()}};
   $('#navTab').onclick=()=>{closeDrawer();openTabDialog()};
   $('#navPause').onclick=()=>{closeDrawer();qpOn('button')};
   $('#navCloak').onclick=()=>{closeDrawer();cloakOpen('button')};
-  $('#navDl').onclick=dlLauncher;
   navKeySync();
   /* the phone and tablet tab bar: the same five sections, always in reach */
   const mt=$('#mtabs');
@@ -6860,7 +6767,6 @@ document.addEventListener('animationend',e=>{
   if(e.animationName==='mvout'&&goLeave&&e.target===goLeave)goClear();
 });
 const gotoSection=go;
-
 /* ===================== LAUNCHING ===================== */
 /* open mode: auto (3.1 default) | tab (a separate tab) | viewer (inside the launcher)
    Auto is the smart one. With "Open Auto in about:blank" on (the default) it
@@ -7149,7 +7055,6 @@ function showTrouble(h){
   e.querySelector('#trIf').onclick=()=>{hideTrouble();if(h.main)launchMainFrame();else viewerOpen(h)};
   trT=setTimeout(hideTrouble,25000);
 }
-
 /* ===================== THE CHAT HUB ITSELF ===================== */
 let launching=false;
 function setStatus(kind,msg){
@@ -7183,12 +7088,10 @@ async function launchMainFrame(){
   f.onload=reveal;t=setTimeout(reveal,12000);f.srcdoc=text;document.body.appendChild(f);
   const bar=document.createElement('div');bar.className='appbar';bar.id='appBar';
   bar.innerHTML='<button type="button" data-a="app">'+svgi('dl')+'<span>App</span></button>'
-   +'<button type="button" data-a="l">'+svgi('dl')+'<span>Launcher</span></button>'
    +'<button type="button" class="x" data-a="x">'+svgi('x')+'<span>Close</span></button>';
   bar.onclick=e=>{
     const a=e.target.closest('button');if(!a)return;
     if(a.dataset.a==='app')downloadText(slug(MAIN_APP.name)+'.html',text);
-    else if(a.dataset.a==='l')dlLauncher();
     else{f.remove();bar.remove();ROOT.classList.remove('app-open');launching=false;setStatus(null);identitySync();coverSync()}
   };
   document.body.appendChild(bar);
@@ -7244,7 +7147,6 @@ function handOffInvite(f,host){
   };
   try{host.addEventListener('message',on)}catch(_){}
 }
-
 /* ======== js_fetchtext.js ======== */
 async function fetchText(url){
   let last;
@@ -7263,7 +7165,6 @@ async function fetchText(url){
 
 /* ======== js_openhelp.js ======== */
 const isRaw=u=>/raw\.githubusercontent\.com/.test(u||'');
-
 /* ======== js_repoloader.js ======== */
 /* ===================== MULTI-FILE APPS (whole GitHub repos) =====================
    Some games are a folder of files (loader, .wasm, .data, css, images...). They can't be one srcdoc string, so:
@@ -7587,7 +7488,6 @@ function rlProgress(name){
   return{fn:(f,label)=>{const now_=Date.now();if(f<1&&now_-last<150)return;last=now_;s.textContent=(label||'Loading')+' '+name+(f>0&&f<1?' · '+Math.round(f*100)+'%':'…')},
     done:()=>t.remove()};
 }
-
 /* ======== js_viewer.js ======== */
 const V=$('#viewer');let vCur=null,vText=null,vTok=0,vFr=$('#vFrame');
 /* vBlockT is the timer behind the "this site won't embed" panel; vScroll is
@@ -7685,7 +7585,6 @@ function vIdent(h){
     host.textContent=t;
   }
 }
-
 /* ======== WHEN A SITE REFUSES TO BE EMBEDDED ========
    A site that sends `X-Frame-Options: DENY` or `Content-Security-Policy:
    frame-ancestors 'none'` is stopped by the browser before any of our code
@@ -7942,7 +7841,6 @@ function vMoreSync(){
   host.innerHTML='';vMore=null;
   const items=[];
   if(vCur&&!vCur.repo)items.push({value:'dl',label:'Download this app as one page'});
-  items.push({value:'dll',label:'Download the launcher'});
   items.push({sep:true});
   items.push({value:'tab',label:'Open in a new tab'});
   items.push({value:'reload',label:'Reload'});
@@ -7955,7 +7853,6 @@ function vMoreSync(){
     items:items,
     onChange:k=>{
       if(k==='dl'&&vCur)dlApp(vCur.name,vCur.url,vText);
-      else if(k==='dll')dlLauncher();
       else if(k==='tab'&&vCur)openTab(vCur);
       else if(k==='reload'&&vCur)viewerOpen(vCur);
       else if(k==='bare'){V.classList.add('bare');vBarSync();toast('Toolbar hidden \u2014 use \u201cShow bar\u201d to bring it back')}
@@ -7975,7 +7872,6 @@ function vMoreSync(){
     t.title='More actions';
   }
 }
-
 /* ======== js_fetchapp.js ======== */
 /* Itsuki's Chat Hub is a multi-file site; launch.html in the repo is the same site built into ONE file, which is
    what a frame needs. The newest copy is used every launch:
@@ -8028,7 +7924,6 @@ function ichUpdates(f,host,onText){
     try{const t=await fetchApp();if(onText)onText(t);f.srcdoc=t}catch(_){try{toast('Couldn’t download the update.','err')}catch(__){}}};
   try{host.addEventListener('message',on)}catch(_){}
 }
-
 /* ======== js_tzqt.js ======== */
 const TZ=[['New York','America/New_York'],['London','Europe/London'],['Tokyo','Asia/Tokyo'],['Sydney','Australia/Sydney']],MN=['New Moon','Waxing Crescent','First Quarter','Waxing Gibbous','Full Moon','Waning Gibbous','Last Quarter','Waning Crescent'],ME=Array.from('🌑🌒🌓🌔🌕🌖🌗🌘'),
 QT=['Small steps every day beat big plans someday.','Done is better than perfect — ship it.','Take a breath. You are doing better than you think.','Curiosity is a superpower. Follow it today.','Focus on one thing for the next 25 minutes.','Rest is productive too. Drink some water.','Make something today that you would use yourself.','Progress, not perfection.','Your future self will thank you for starting now.','Be kind to yourself and to others today.'];
@@ -8062,7 +7957,6 @@ function tick(){
   if(typeof tcPaint==='function')tcPaint();
 }
 setInterval(tick,1000);
-
 /* ======== js_searchmatch.js ======== */
 /* Ranking: the whole query against the name first (exact, starts with, a word
    that starts with it, anywhere), then every word of a multi-word query has to
@@ -8093,7 +7987,6 @@ function hlName(name,q){
   const L=q.trim().length;
   return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+L))+'</mark>'+esc(s.slice(i+L));
 }
-
 /* ======== js_ui_b.js ======== */
 /* ===================== SEARCH ===================== */
 let sSel=-1,sList=[],sDeb=0;
@@ -8190,7 +8083,6 @@ document.addEventListener('pointerover',e=>{
   const rows=$$('#sres .row'),i=rows.indexOf(r);
   if(i>=0&&i!==sSel){sSel=i;rows.forEach((x,k)=>{x.classList.toggle('sel',k===i);x.setAttribute('aria-selected',k===i)})}
 },{passive:true});
-
 /* ===================== HOME ===================== */
 const GREET=h=>h<5?['Still up','🦉']:h<12?['Good morning','☀️']:h<18?['Good afternoon','🌤️']:['Good evening','🌙'];
 function tilesHtml(){
@@ -8208,16 +8100,8 @@ function tilesHtml(){
   +'<div class="tile s2" style="--i:11"><h4>'+svgi('chart')+'Your stats</h4><div class="nums"><div><b id="st1" style="font-size:24px"></b><span class="v">things opened</span></div><div><b id="st2" style="font-size:24px"></b><span class="v">favorites</span></div></div><span class="v" id="st3"></span></div>'
   +'</div>';
 }
-const SITE_FEATURES=[
-  ['globe','Itsukis Chat','Global chat, private rooms and announcements. Up to 10 images per message and @pings.'],
-  ['chat','Itsuki DMs','Private chats with a friend request system.'],
-  ['music','Music player','Search songs and play them while you chat, with a seekable progress bar.'],
-  ['ticket','VIP Lounge & Daily Spin','A VIP room, Legend and Star roles, and a daily spin for rewards.'],
-  ['gift','Seasonal passes','Level up for titles, badges and glowing name effects everyone can see.'],
-  ['cog','Settings','Style your bubbles, set a personal background, tune blur and add pronouns.']
-];
 const FOOT='<footer class="foot">'
- +'<div class="foot-card"><span class="fc-i">'+ichMark({label:'ICH'})+'</span><div><b>Itsukis Chat Hub Launcher</b><span>Version '+LVER+' · made by <strong>Jace</strong></span></div></div>'
+ +'<div class="foot-card"><span class="fc-i">'+ichMark({label:'ICH'})+'</span><div><b>Boingz Hub Launcher</b><span>Version '+LVER+' · made by <strong>Jace</strong></span></div></div>'
  +'<div class="tqq"><span class="tqq-badge">TQQ</span><div class="tqq-txt"><small>Name inspiration</small><b>The Quintessential Quintuplets</b></div>'
  +'<div class="tqq-sis" aria-hidden="true"><i style="background:#ff9ec4"></i><i style="background:#b78cff"></i><i style="background:#5aa9ff"></i><i style="background:#5ee08a"></i><i style="background:#ff5d73"></i></div></div>'
  +'<div class="foot-keys"><kbd>1</kbd>–<kbd>5</kbd> sections · <kbd>/</kbd> search · <kbd>Esc</kbd> close</div></footer>';
@@ -8226,20 +8110,17 @@ const FOOT='<footer class="foot">'
    window.__ICON, is still used by the desktop mode's icons.) */
 function brandArt(label){return ichMark({label:label||'ICH'})}
 function featCard(){
-  const chips=[['chat','Global chat'],['bell','DMs'],['music','Music'],['ticket','VIP & daily spin'],['gift','Seasonal passes']];
-  return '<section class="feat"><i class="xm-cap" aria-hidden="true"></i>'
-   +'<div class="fi">'+brandArt("Itsuki's Chat Hub")+'</div>'
-   +'<div class="fb"><span class="tagline"><i></i>Main site</span><h3>Itsuki’s Chat Hub</h3>'
-     +'<p>The global chat hub: rooms, DMs, music, the VIP lounge and seasonal passes. Sign in with your account and jump straight into chat.</p>'
-     +'<div class="chips">'+chips.map(([i,t])=>'<span>'+svgi(i)+esc(t)+'</span>').join('')+'</div></div>'
+  const title='Boingz Hub';
+  const letters=Array.from(title).map((ch,i)=>
+    ch===' '?'<span class="boingz-space" aria-hidden="true">&nbsp;</span>'
+      :'<span class="boingz-letter" style="--letter-index:'+i+'" aria-hidden="true">'+esc(ch)+'</span>'
+  ).join('');
+  return '<section class="feat">'
+   +'<div class="fi">'+brandArt('Boingz Hub')+'</div>'
+   +'<div class="fb"><h3 class="boingz-title" aria-label="Boingz Hub">'+letters+'</h3>'
+     +'<p>The perfect hub for all your unblocked needs.</p></div>'
    +'<div class="fa">'
-     +'<button class="btn pri wide launch" id="mainGo" type="button">'+svgi('rocket')+'<span>Launch Chat Hub</span></button>'
-     +'<span class="fnote" id="mainNote"></span>'
-     +'<button class="dlcard" id="homeDl" type="button" aria-label="Download the auto-updating launcher">'
-       +'<span class="dli"><svg class="i-dl" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.dl+'"/></svg>'
-       +'<svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.check+'"/></svg></span>'
-       +'<span class="dlt"><b>Download Launcher</b><small>Auto-updating · always the latest</small></span>'
-       +'<span class="dlgo">'+svgi('chevr')+'</span></button>'
+     +'<button class="btn pri wide launch" id="mainGo" type="button">'+svgi('rocket')+'<span>Explore Games</span></button>'
    +'</div></section>';
 }
 /* A quiet line on the dashboard about the wait, so nobody has to find out the
@@ -8259,8 +8140,8 @@ function loadNote(){
    +'</section>';
 }
 /* The dashboard reads top to bottom in order of what you came for: who and
-   when (the greeting), the main site, your own things (favorites and recent),
-   Suki's games, then the at-a-glance tiles and the main-site tour. */
+   when (the greeting), the Boingz Hub intro, your own things (favorites and recent),
+   Suki's games, then the at-a-glance tiles. */
 function renderHome(){
   const sukis=ALL.filter(h=>h.group==='Apps By Suki');
   const hor=sukis.find(h=>h.arena),rest=sukis.filter(h=>!h.arena&&!h.main);
@@ -8280,9 +8161,6 @@ function renderHome(){
   h.push('<div class="grid">'+(hor?arena(hor):'')+rest.map((x,i)=>card(x,i)).join('')+'</div>');
   h.push('<div class="sec-h"><h3>'+modeIc('spark')+'At a glance</h3></div>');
   h.push(tilesHtml());
-  h.push('<div class="sec-h"><h3>'+modeIc('layers')+'What’s on the main site</h3></div>');
-  h.push('<section class="feats">'+SITE_FEATURES.map(([i,t,d])=>
-    '<div class="opt"><div class="ic">'+svgi(i)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>').join('')+'</section>');
   h.push(FOOT);
   h.push('</div>');
   $('#s-home').innerHTML=h.join('');
@@ -8334,7 +8212,6 @@ function fillHomeDynamic(){
   tick();
 }
 window._onTheme=()=>{if(at==='home')fillHomeDynamic();if(at==='set')refreshThemeUI()};
-
 /* ===================== LIBRARY ===================== */
 let libSec=store.get('libSec','all'),libQ='',libSort=store.get('libSort','default'),libSeg=null;
 const SORTS=[['default','Grouped'],['az','A → Z'],['za','Z → A'],['fav','Favorites first']];
@@ -8354,7 +8231,8 @@ function renderLib(){
      +'<span class="ccount" id="libCount"></span>'
    +'</div>'
    +'<div class="sbar lsbar"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="'+PATHS.search+'"/></svg><input class="search" id="lq" placeholder="Filter this list…" autocomplete="off" spellcheck="false" aria-label="Filter the library" value="'+esc(libQ)+'"></div>'
-   +'<div class="grid" id="libGrid"></div></div>';
+   +'<div class="grid" id="libGrid"></div>'
+   +'<div class="credit">These games belong to their original creators. Full credit to them.</div></div>';
   libSeg=seg($('#libTabs'),k=>{libSec=k;store.set('libSec',k);drawLib()},libSec);
   seg($('#libLay'),k=>lookSet('layout',k),lookGet('layout'));
   const lq=$('#lq');
@@ -8424,7 +8302,6 @@ function renderFavs(quiet){
      :'<div class="empty2"><span class="em2">'+svgi('star')+'</span><b>No favorites yet</b>Tap the heart on any game, hub or proxy and it shows up here.</div>')
    +'</div>';
 }
-
 /* ===================== LAUNCH DELAY EDITOR ===================== */
 /* Same storage key and the same 0–60 second range as 1.x, with the recommended
    value still 6. It controls how long the new tab shows the launcher's own
@@ -8474,7 +8351,6 @@ function wireDelay(){
   $('#dlyZero').onclick=()=>{set(0);toast('Launch delay off')};
   $('#dlyReset').onclick=()=>{set(DELAY_REC);toast('Launch delay reset to '+DELAY_REC+'s')};
 }
-
 /* ===================== QUICK PAUSE =====================
    A neutral, launcher-branded screen that covers the interface until you bring
    it back. It is a privacy and focus feature: it changes what is on your screen
@@ -8581,7 +8457,6 @@ document.addEventListener('keydown',e=>{
   if(CK.on)return;
   if(cloakOn())cloakOpen('key');else qpOn('key');
 },true);
-
 /* ===================== WEBSITE CLOAKS =====================
    What a cloak is, precisely: the title and the icon your browser shows for a
    tab. With Cloak on, every tab the launcher opens for an app — the loading
@@ -8835,7 +8710,6 @@ function cloakClose(){
   clearTimeout(CK.out);
   if(effects()==='off')fin();else CK.out=setTimeout(fin,260);
 }
-
 /* ===================== OPEN IN A SEPARATE TAB =====================
    A plain, user-initiated action: it opens a second tab running the launcher
    from GitHub (with a full copy of this page baked in as the offline fallback).
@@ -8866,7 +8740,6 @@ function setStatusSt(kind,msg){
 /* kept so desktop mode's power buttons keep working */
 function abDone(){try{sessionStorage.setItem('ichl.autoDone','1')}catch(_){}}
 function abBlocked(){popupBlocked(null)}
-
 /* ===================== LOOK SETTINGS ===================== */
 const LOOKS={ui:'glass',rad:'normal',blur:'high',den:'comfy',font:'default',bg:'normal',layout:'cards'};
 function applyLook(){
@@ -9066,13 +8939,10 @@ PANES.behavior=()=>grp('How apps open','Where a game, app or hub goes when you t
   tgl('tbc','Move to about:blank on first click','On: the first click anywhere in the launcher, even on an app, reopens it in an about:blank tab and closes this one. Nothing happens when the launcher is already running in about:blank.',blankClickOn())
  +  segRow('Open apps in','Auto keeps each app inside an about:blank tab, so the tab keeps your cloak or your own name and icon while it runs. Separate tab sends the tab to the app itself. In the launcher uses a frame with a toolbar, which always works even when popups are blocked.','openTabs',OPENMODES)
  +tgl('tab0','Open Auto in about:blank','On: Auto opens each app inside an about:blank page, and if this launcher is already running in about:blank it opens the app right here instead of making another blank tab. Apps only start loading once the launcher has finished starting up. Off: Auto behaves like Separate tab.',autoBlankOn())
- +row('Open the launcher in a separate tab','Opens a second tab running the newest launcher. This tab stays open.',
+ +row('Open the launcher in a separate tab','This opens a second browser tab running the launcher, pulling the newest version and falling back to a built-in copy if it can’t reach GitHub. This tab stays open — nothing here is closed or sent anywhere else.',
    '<button class="btn sec sm" id="setTab" type="button">'+svgi('tab')+'Open</button>')
  +tgl('ttr','Didn’t-load helper','After opening something in a new tab, offer to open it inside the launcher instead when you come back.',store.get('trouble',true)))
- +grp('Launch delay','Preserved from 1.x, including the 0–60 second range and the recommended 6 seconds.',delayPanel())
- +grp('Downloads','',
-   row('Download launcher','A small auto-updating loader. It always pulls the newest launcher, and falls back to a built-in copy offline.',
-     '<button class="btn pri sm" id="setDl" type="button">'+svgi('dl')+'Download</button>'));
+ +grp('Launch delay','Preserved from 1.x, including the 0–60 second range and the recommended 6 seconds.',delayPanel());
 WIRE.behavior=()=>{
   const abRow=()=>{const r=$('#tab0');if(r){const sr=r.closest('.setrow');if(sr)sr.classList.toggle('dim',openMode()!=='auto')}};
   seg($('#openTabs'),k=>{store.set('open',k);abRow();if(at==='home')fillHomeDynamic();toast(k==='auto'?'Apps open automatically'+(autoBlankOn()?' in about:blank':''):k==='tab'?'Apps open in a separate tab':'Apps open inside the launcher')},openMode());
@@ -9081,7 +8951,6 @@ WIRE.behavior=()=>{
   abRow();
   $('#setTab').onclick=()=>openTabDialog();
   bindToggle('ttr','trouble');
-  $('#setDl').onclick=dlLauncher;
   wireDelay();
 };
 
@@ -9309,7 +9178,7 @@ WIRE.advanced=()=>{
 };
 
 /* ---- 10. About ---- */
-PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
+PANES.about=()=>grp('Boingz Hub Launcher',' ',
   '<div class="kvs">'
    +'<div class="kv"><small>Version</small><b>'+LVER+'</b></div>'
    +'<div class="kv"><small>Design</small><b>Modern 3.1</b></div>'
@@ -9317,8 +9186,7 @@ PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
    +'<div class="kv"><small>Made by</small><b>Jace</b></div>'
   +'</div>'
  +row('What’s new','What changed in the latest update ('+LVER+').','<button class="btn sec sm" id="abNew" type="button">'+svgi('spark')+'Open</button>')
- +row('Replay the tutorial','The guided tour from your first visit.','<button class="btn sec sm" id="abTour" type="button">'+svgi('play')+'Replay</button>')
- +row('Download launcher','The auto-updating loader.','<button class="btn sec sm" id="abDl" type="button">'+svgi('dl')+'Download</button>'))
+ +row('Replay the tutorial','The guided tour from your first visit.','<button class="btn sec sm" id="abTour" type="button">'+svgi('play')+'Replay</button>'))
  +grp('What changed in 3.2','',
    '<ul class="chg">'
    +'<li>Surge, an AI chatbot made by Suki, is built in and featured on Home. It runs from GitHub with jsDelivr and built-in backups.</li>'
@@ -9350,21 +9218,13 @@ PANES.about=()=>grp('Itsukis Chat Hub Launcher',' ',
 WIRE.about=()=>{
   $('#abTour').onclick=()=>obStart(true);
   $('#abNew').onclick=()=>wnOpen();
-  $('#abDl').onclick=dlLauncher;
 };
-
 /* ===================== GLOBAL EVENTS ===================== */
 $('#stage').addEventListener('click',e=>{
   if(themeClick(e))return;
   const g=e.target.closest('[data-go]');
   if(g){go(g.dataset.go);if(g.dataset.cat&&typeof showCat==='function')showCat(g.dataset.cat);return}
-  if(e.target.closest('#homeDl')){
-    dlLauncher();
-    const hb=$('#homeDl');hb.classList.add('done');
-    clearTimeout(hb._t);hb._t=setTimeout(()=>hb.classList.remove('done'),2200);
-    return;
-  }
-  if(e.target.closest('#mainGo')){mainFlow();return}
+  if(e.target.closest('#mainGo')){go('lib');return}
   if(e.target.closest('#holTile')){go('set');setTimeout(()=>showCat('themes'),0);return}
   const f=e.target.closest('[data-fav]');if(f){e.stopPropagation();toggleFav(f.dataset.fav);return}
   const x=e.target.closest('[data-ext]');if(x){e.stopPropagation();launchExternal(byKey[x.dataset.ext]);return}
@@ -9449,9 +9309,8 @@ $('#pbBg').onclick=e=>{if(e.target.id==='pbBg')closePopupBlocked()};
 $('#modeX').onclick=()=>{if(!launching)closeModeModal()};
 $('#modeRetry').onclick=()=>{launching=false;launchMainFrame()};
 $('#modeBg').onclick=e=>{if(e.target.id==='modeBg'&&!launching)closeModeModal()};
-
 /* ======== js_abdoc.js ======== */
-const AB_RAW='https://raw.githubusercontent.com/jace01b-web/ICH-launcher-site/main/index.html';
+const AB_RAW='https://raw.githubusercontent.com/Boingzy/Boingz-launcher-site/main/index.html';
 const AB_NAME='ich-blank';
 /* already running inside the about:blank copy? then never launch again (that was the infinite loop) */
 function inBlank(){
@@ -9566,9 +9425,9 @@ function osBuild(){
   if(osEl)return;
   osEl=document.createElement('div');osEl.className='os';osEl.id='os';
   osEl.innerHTML='<div class="os-wall"></div>'
-   +'<div class="os-menubar"><b>Itsukis</b><span>File</span><span>Window</span><span>Help</span><div class="mr"><span>􀊫</span><span id="osMacClock"></span></div></div>'
+   +'<div class="os-menubar"><b>Boingz Hub</b><span>File</span><span>Window</span><span>Help</span><div class="mr"><span>􀊫</span><span id="osMacClock"></span></div></div>'
    +'<div class="os-icons" id="osIcons"></div>'
-   +'<div class="os-win" id="osWin"><div class="os-bar" id="osBar"><span class="wi"><img data-ic alt=""></span><b id="osTitle">Itsukis Hub</b>'
+   +'<div class="os-win" id="osWin"><div class="os-bar" id="osBar"><span class="wi"><img data-ic alt=""></span><b id="osTitle">Boingz Hub</b>'
      +'<div class="os-ctl"><button data-w="min" type="button" title="Minimise">&#9472;</button><button data-w="max" type="button" title="Maximise">&#9723;</button><button data-w="close" type="button" title="Close">&#10005;</button></div></div>'
      +'<div class="os-body" id="osBody"></div></div>'
    +'<div class="os-start" id="osStart"><input class="osq" id="osQ" placeholder="Search apps, games and hubs…" autocomplete="off" spellcheck="false">'
@@ -9583,14 +9442,14 @@ function osBuild(){
 
   /* desktop icons */
   const icons=[{k:'main',n:"Itsuki's Chat Hub",h:MAIN_ITEM}].concat(OS_SHORT.map(([k,e,n])=>({k,n,e})))
-    .concat([{k:'dl',n:'Download Launcher',e:'⬇️'},{k:'bin',n:'Recycle Bin',e:'🗑️'}]);
+    .concat([{k:'bin',n:'Recycle Bin',e:'🗑️'}]);
   $('#osIcons',osEl).innerHTML=icons.map(i=>'<button class="os-icn" type="button" data-os="'+i.k+'">'
     +(i.h?osGl(i.h):'<span class="gl">'+i.e+'</span>')+'<span>'+esc(i.n)+'</span></button>').join('');
 
   /* taskbar */
   $('#osMid',osEl).innerHTML='<button class="os-tbtn os-sb" id="osStartBtn" type="button" title="Start">'
     +'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg></button>'
-    +'<button class="os-tbtn" data-os="win" id="osWinBtn" type="button" title="Itsukis Hub"><span class="gl"><img data-ic alt=""></span></button>'
+    +'<button class="os-tbtn" data-os="win" id="osWinBtn" type="button" title="Boingz Hub"><span class="gl"><img data-ic alt=""></span></button>'
     +OS_SHORT.map(([k,e,n])=>'<button class="os-tbtn" data-os="'+k+'" type="button" title="'+n+'">'+e+'</button>').join('')
     +'<button class="os-tbtn" data-os="main" type="button" title="Launch the Chat Hub">💬</button>';
   $$('img[data-ic]',osEl).forEach(i=>i.src=ICON);
@@ -9612,7 +9471,6 @@ function osBuild(){
     if(k){
       const a=k.dataset.os;osStart(false);
       if(a==='main'){osWin.classList.add('hide');osSync();mainFlow()}
-      else if(a==='dl'){dlLauncher()}
       else if(a==='bin'){toast('Nothing in here 🗑️')}
       else if(a==='win'){osShow()}
       else{osShow();go(a)}
@@ -9694,7 +9552,6 @@ function applyOS(){
   try{ind.done=false;ind();segs.forEach(s=>s.place())}catch(_){}
   dotSync(true);                     /* the desktop has its own wallpaper */
 }
-
 /* ======== js_dots.js ======== */
 /* ===================== THE DOT FIELD =====================
    The halftone background, and the interaction that lives on top of it.
@@ -9730,7 +9587,6 @@ function applyOS(){
    · if a canvas can't be had, html.nodots switches on a CSS halftone and
      every interactive part quietly stands down.
    · Off / Subtle / Full is honoured throughout — see fxCfg.               */
-
 /* ===================== PAGE METRICS =====================
    One place that answers "how tall is the document, and how wide is the
    viewport", and one place that writes the answer out as --docH for the
@@ -10356,7 +10212,6 @@ if(window.visualViewport){
     clearTimeout(DOTS.t);DOTS.t=setTimeout(dotSync,180);
   },{passive:true});
 }
-
 /* ===================== INTERACTION =====================
    One loop, one canvas, four kinds of effect layered on the same dot field:
 
@@ -10991,7 +10846,6 @@ document.addEventListener('animationend',e=>{
   e.target.classList.remove('pressed');
   if(pressEl===e.target){pressEl=null;clearTimeout(pressT)}
 },true);
-
 /* ======== js_timechip.js ======== */
 /* ===================== THE CLOCK IN THE CORNER =====================
    A small readout at the bottom-left, and behind it the date changer the
@@ -11116,8 +10970,6 @@ document.addEventListener('click',()=>{if(TCP&&!TCP.hidden)tcClose()});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&TCP&&!TCP.hidden){tcClose();if(TCB)TCB.focus()}
 },true);
-
-
 /* ======== js_onboarding.js ======== */
 /* ===================== FIRST-RUN TOUR =====================
    A welcome panel, a guided tour that spotlights the real controls, and a
@@ -11151,7 +11003,7 @@ const OB_STEPS=[
   {ic:'menu',t:'Find your way around',sel:['#nav .tabs','#mtabs'],
    d:'This is the navigation. <b>Home</b> is your dashboard, <b>Games</b> holds every game, app and hub, <b>Proxies</b> opens blocked sites, <b>Favorites</b> keeps what you’ve pinned, and <b>Settings</b> is where you make it yours. Keys <kbd>1</kbd>–<kbd>5</kbd> jump between them.'},
   {ic:'home',t:'Your Home dashboard',go:'home',sel:['#s-home .feat'],
-   d:'Home greets you and puts the main site front and centre: <b>Launch Chat Hub</b> opens Itsuki’s Chat Hub. Below it are your favorites, the things you opened recently, Suki’s games and a few at-a-glance tiles.'},
+   d:'Home introduces Boingz Hub. Use <b>Explore Games</b> to browse the library, then find your favorites, recently opened items and dashboard below.'},
   {ic:'games',t:'Games and hubs',sel:['#nav [data-s="lib"]','#mtabs [data-s="lib"]'],
    d:'The full library. Filter by Apps, Hubs or Links, sort A–Z or favorites first, and switch between Cards, List and Tiles. Tap a card to open it, or its <b>New tab</b> button to open it in a separate tab.'},
   {ic:'search',t:'Search everything',sel:['#sbarTop'],
@@ -11253,7 +11105,7 @@ function obShow(i,dir){
   if(st.kind==='welcome'){
     hero.innerHTML='<span class="ob-logo">'+ichMark({label:'ICH'})+'</span>';
     ic.innerHTML='';
-    $('#obT',el).textContent='Welcome to Itsukis Chat Hub!';
+    $('#obT',el).textContent='Welcome to Boingz Hub!';
     $('#obD',el).innerHTML='<span class="ob-sub">Your games, hubs, proxies, and favorite tools — all in one place.</span>'
       +'Everything here is unlocked and opens straight from the launcher, no sign-in needed. Take a 30-second tour to see where things are.';
   }else if(st.kind==='finish'){
@@ -11374,7 +11226,6 @@ function obAuto(){
     obStart(false);
   },420);
 }
-
 /* ======== js_whatsnew.js ======== */
 /* ===================== SURGE FEATURE CARD + WHAT'S NEW (3.2) =====================
    The featured slot on Home can hold an AI app (`ai:true` in HUBS). It gets its own card that says plainly
